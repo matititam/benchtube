@@ -1,0 +1,39 @@
+name: Weekly BenchTube Update
+
+on:
+  schedule:
+    # Runs every Sunday at 02:00 UTC
+    - cron: '0 2 * * 0'
+  # Adds a manual "Run workflow" button in the GitHub Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-videos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests yt-dlp
+
+      - name: Fetch and curate new videos
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_creators.py --max-videos 25
+
+      - name: Commit and push updated vault
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add videos.json dropped_ids.json
+          git diff --staged --quiet || (git commit -m "Auto-update BenchTube videos" && git push)
