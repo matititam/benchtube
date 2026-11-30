@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BenchTube — Hardware Engineering Video Vault</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #181c23;
+      --surface-hover: #212731;
+      --border: #2a313d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3fb950;
+      --accent-dim: rgba(63, 185, 80, 0.15);
+      --blue: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15, 17, 21, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.2rem; }
+    .brand span { color: var(--accent); }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    input[type="search"], select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    input[type="search"] { width: 240px; }
+    input[type="search"]:focus, select:focus { border-color: var(--accent); }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      padding: 16px 24px 0;
+      flex-wrap: wrap;
+    }
+    .tab {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent-dim);
+      color: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    main {
+      padding: 20px 24px 48px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .thumb-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(15, 17, 21, 0.88);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .card-title { font-size: 1rem; font-weight: 600; line-height: 1.35; }
+    .card-meta { font-size: 0.85rem; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+    .tag {
+      font-size: 0.75rem;
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .save-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .save-btn.saved { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
+
+    /* Modal Player */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      width: 100%;
+      max-width: 1100px;
+      max-height: 90vh;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+    }
+    @media (max-width: 850px) { .modal { grid-template-columns: 1fr; } }
+    .player-col { padding: 20px; border-right: 1px solid var(--border); }
+    .iframe-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; }
+    .iframe-wrap iframe { width: 100%; height: 100%; border: 0; }
+    .comments-col { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .modal-header { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-top: 14px; }
+    .close-btn {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    .why-box {
+      background: var(--accent-dim);
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+    .ts-btn {
+      background: var(--bg);
+      color: var(--blue);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      margin: 4px 6px 0 0;
+    }
+    .comment-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+    }
+    .comment-meta {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-bottom: 6px;
+    }
+    .comment-meta a { color: var(--blue); text-decoration: none; }
+    .empty { text-align: center; color: var(--muted); padding: 60px 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">⚡ Bench<span>Tube</span></div>
+  <div class="controls">
+    <input type="search" id="searchInput" placeholder="Search titles, channels, comments..." />
+    <select id="sortSelect">
+      <option value="mentions">Sort: Most Cited</option>
+      <option value="upvotes">Sort: Most Upvoted</option>
+    </select>
+  </div>
+</header>
+
+<div class="tabs" id="tabs"></div>
+
+<main>
+  <div id="grid" class="grid"></div>
+  <div id="empty" class="empty" style="display:none;"></div>
+</main>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div class="player-col">
+      <div class="iframe-wrap">
+        <iframe id="ytPlayer" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+      </div>
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle" style="font-size:1.15rem;"></h2>
+          <p id="modalChannel" style="color:var(--muted); font-size:0.9rem; margin-top:4px;"></p>
+        </div>
+        <button class="close-btn" onclick="closeModal()">✕ Close</button>
+      </div>
+      <div id="modalTimestamps" style="margin-top:12px;"></div>
+    </div>
+    <div class="comments-col">
+      <div id="modalWhy"></div>
+      <h3 style="font-size:0.95rem; color:var(--muted);">Why Engineers Linked This (Reddit)</h3>
+      <div id="modalComments" style="display:flex; flex-direction:column; gap:10px;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  let allVideos = [];
+  let activeFilter = "ALL";
+  let currentVideoId = null;
+  const savedSet = new Set(JSON.parse(localStorage.getItem("benchtube_saved") || "[]"));
+
+  function escapeHtml(str) {
+    return (str || "").replace(/[&<>"']/g, m => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[m]));
+  }
+
+  function formatTime(sec) {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `${m}:${String(s).padStart(2, "0")}`;
+  }
+
+  function toggleSave(e, videoId) {
+    e.stopPropagation();
+    if (savedSet.has(videoId)) savedSet.delete(videoId);
+    else savedSet.add(videoId);
+    localStorage.setItem("benchtube_saved", JSON.stringify([...savedSet]));
+    render();
+  }
+
+  function buildTabs() {
+    const subs = new Set();
+    allVideos.forEach(v => (v.subreddits || []).forEach(s => subs.add(s)));
+    const tabsEl = document.getElementById("tabs");
+    const items = ["ALL", ...[...subs].sort(), "SAVED"];
+    tabsEl.innerHTML = items.map(item => {
+      const label = item === "ALL" ? `All (${allVideos.length})`
+        : item === "SAVED" ? `Watch Later (${savedSet.size})`
+        : `r/${item}`;
+      return `<button class="tab ${activeFilter === item ? "active" : ""}" onclick="setFilter('${item}')">${label}</button>`;
+    }).join("");
+  }
+
+  function setFilter(f) {
+    activeFilter = f;
+    render();
+  }
+
+  function render() {
+    buildTabs();
+    const query = document.getElementById("searchInput").value.toLowerCase().trim();
+    const sortBy = document.getElementById("sortSelect").value;
+
+    let list = allVideos.filter(v => {
+      if (activeFilter === "SAVED" && !savedSet.has(v.video_id)) return false;
+      if (activeFilter !== "ALL" && activeFilter !== "SAVED" && !(v.subreddits || []).includes(activeFilter)) return false;
+      if (!query) return true;
+      const haystack = [
+        v.title, v.channel, v.primary_pillar,
+        ...(v.topics || []),
+        ...(v.comments || []).map(c => c.body)
+      ].join(" ").toLowerCase();
+      return haystack.includes(query);
+    });
+
+    list.sort((a, b) => sortBy === "upvotes"
+      ? (b.total_comment_upvotes || 0) - (a.total_comment_upvotes || 0)
+      : (b.mentions_count || 0) - (a.mentions_count || 0) || (b.total_comment_upvotes || 0) - (a.total_comment_upvotes || 0)
+    );
+
+    const grid = document.getElementById("grid");
+    const empty = document.getElementById("empty");
+
+    if (!list.length) {
+      grid.innerHTML = "";
+      empty.style.display = "block";
+      empty.textContent = "No videos match your current filter.";
+      return;
+    }
+
+    empty.style.display = "none";
+    grid.innerHTML = list.map(v => {
+      const isSaved = savedSet.has(v.video_id);
+      const tags = [
+        ...(v.primary_pillar ? [v.primary_pillar] : []),
+        ...(v.subreddits || []).map(s => `r/${s}`)
+      ];
+      return `
+        <div class="card" onclick="openModal('${v.video_id}')">
+          <div class="thumb-wrap">
+            <img src="${escapeHtml(v.thumbnail_url)}" alt="${escapeHtml(v.title)}" loading="lazy" />
+            <div class="badge">Cited ${v.mentions_count}x · ▲ ${v.total_comment_upvotes}</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">${escapeHtml(v.title)}</div>
+            <div class="card-meta">
+              <span>${escapeHtml(v.channel)}</span>
+              <button class="save-btn ${isSaved ? "saved" : ""}" onclick="toggleSave(event, '${v.video_id}')">
+                ${isSaved ? "★ Saved" : "☆ Save"}
+              </button>
+            </div>
+            <div class="tags">${tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join("")}</div>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function loadPlayer(videoId, startSec = 0) {
+    const startParam = startSec > 0 ? `&start=${startSec}` : "";
+    document.getElementById("ytPlayer").src = `https://www.youtube.com/embed/${videoId}?autoplay=1${startParam}`;
+  }
+
+  function openModal(videoId) {
+    const v = allVideos.find(x => x.video_id === videoId);
+    if (!v) return;
+    currentVideoId = videoId;
+    const firstTs = (v.timestamps && v.timestamps.length) ? v.timestamps[0].seconds : 0;
+    loadPlayer(videoId, firstTs);
+
+    document.getElementById("modalTitle").textContent = v.title;
+    document.getElementById("modalChannel").textContent = `${v.channel} · Cited in ${v.mentions_count} comment(s)`;
+
+    const tsEl = document.getElementById("modalTimestamps");
+    if (v.timestamps && v.timestamps.length) {
+      tsEl.innerHTML = `<div style="font-size:0.82rem; color:var(--muted); margin-bottom:4px;">Jump to recommended timestamps:</div>` +
+        v.timestamps.map(t => `<button class="ts-btn" onclick="loadPlayer('${videoId}', ${t.seconds})">▶ ${formatTime(t.seconds)}</button>`).join("");
+    } else {
+      tsEl.innerHTML = "";
+    }
+
+    const whyEl = document.getElementById("modalWhy");
+    whyEl.innerHTML = v.why_recommended
+      ? `<div class="why-box"><strong>Engineer Summary:</strong> ${escapeHtml(v.why_recommended)}</div>`
+      : "";
+
+    document.getElementById("modalComments").innerHTML = (v.comments || []).map(c => `
+      <div class="comment-card">
+        <div class="comment-meta">
+          <span>r/${escapeHtml(c.subreddit)} · ▲ ${c.score}</span>
+          ${c.permalink ? `<a href="${escapeHtml(c.permalink)}" target="_blank" rel="noopener">View thread ↗</a>` : ""}
+        </div>
+        <div>${escapeHtml(c.body)}</div>
+      </div>
+    `).join("");
+
+    document.getElementById("modalBackdrop").classList.add("open");
+  }
+
+  function closeModal() {
+    document.getElementById("modalBackdrop").classList.remove("open");
+    document.getElementById("ytPlayer").src = "";
+  }
+
+  document.getElementById("modalBackdrop").addEventListener("click", closeModal);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+  document.getElementById("searchInput").addEventListener("input", render);
+  document.getElementById("sortSelect").addEventListener("change", render);
+
+  fetch("videos.json")
+    .then(r => { if (!r.ok) throw new Error("Could not load videos.json"); return r.json(); })
+    .then(data => { allVideos = data; render(); })
+    .catch(() => {
+      document.getElementById("empty").style.display = "block";
+      document.getElementById("empty").innerHTML =
+        "Could not load <code>videos.json</code>.<br>Make sure you open this page via <code>http://localhost:8000</code> using Python's local server.";
+    });
+</script>
+</body>
+</html>

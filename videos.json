@@ -1,0 +1,178 @@
+[
+  {
+    "video_id": "2AXv49dDQJw",
+    "url": "https://www.youtube.com/watch?v=2AXv49dDQJw",
+    "mentions_count": 3,
+    "total_comment_upvotes": 26,
+    "subreddits": [
+      "ElectricalEngineering"
+    ],
+    "timestamps": [],
+    "comments": [
+      {
+        "subreddit": "ElectricalEngineering",
+        "score": 16,
+        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y6ja1g/electricity_flow/19t90d17cza2o/",
+        "body": "I’m just gonna leave this here: https://m.youtube.com/watch?v=2AXv49dDQJw"
+      },
+      {
+        "subreddit": "ElectricalEngineering",
+        "score": 9,
+        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y6ja1g/electricity_flow/19t90o5aqznwl/",
+        "body": "Upvote for alpha phoenix!\n\nhttps://m.youtube.com/watch?v=2AXv49dDQJw"
+      },
+      {
+        "subreddit": "ElectricalEngineering",
+        "score": 1,
+        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y6ja1g/electricity_flow/19t9wag6quklg/",
+        "body": "Not too fast to detect at all:\n\nhttps://m.youtube.com/watch?v=2AXv49dDQJw"
+      }
+    ],
+    "title": "Watch electricity hit a fork in the road at half a billion frames per second",
+    "channel": "AlphaPhoenix",
+    "thumbnail_url": "https://i.ytimg.com/vi/2AXv49dDQJw/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Wave propagation",
+      "Transmission lines",
+      "High-speed imaging",
+      "Electromagnetic wavefronts"
+    ],
+    "format": "Lab Measurement Demo",
+    "difficulty": "Intermediate",
+    "why_recommended": "Visually demonstrates high-speed wave propagation, reflections, and transmission line behavior at half a billion frames per second, offering deep intuition for signal integrity concepts.",
+    "is_self_promo": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "mmMshWVvf60",
+    "url": "https://www.youtube.com/watch?v=mmMshWVvf60",
+    "mentions_count": 1,
+    "total_comment_upvotes": 2,
+    "subreddits": [
+      "PrintedCircuitBoard"
+    ],
+    "timestamps": [],
+    "comments": [
+      {
+        "subreddit": "PrintedCircuitBoard",
+        "score": 2,
+        "permalink": "https://reddit.com/r/PrintedCircuitBoard/comments/1xcirfx/video_pcb_fabrication_steps/19rhoxb7xqkxu/",
+        "body": "Appreciate the content. Without any intention of hurting your feelings, your cadence is exhausting. [this is an example of an engaging cadence](https://youtu.be/mmMshWVvf60?si=gkulAWZWnEBS63XL) and it shouldn't matter, because the content you made is great and missing all the stupid fluff this other guy put in his video. I like stripped bare content, but work on your voice recording or use an Ai voice over. \n\nI suck at this myself, just trying to help with future videos"
+      }
+    ],
+    "title": "Everything You Need to Know About Soft Switching (Switching Loss, ZVS, ZCS)",
+    "channel": "ElectrArc240",
+    "thumbnail_url": "https://i.ytimg.com/vi/mmMshWVvf60/hqdefault.jpg",
+    "primary_pillar": "Power Electronics (SMPS)",
+    "topics": [
+      "Soft Switching",
+      "ZVS",
+      "ZCS",
+      "Switching Loss Reduction"
+    ],
+    "format": "Deep-Dive Lecture",
+    "difficulty": "Senior",
+    "why_recommended": "This video covers fundamental advanced power electronics topologies and concepts like Zero Voltage Switching (ZVS) and Zero Current Switching (ZCS), which are critical for minimizing switching losses in high-frequency SMPS design.",
+    "is_self_promo": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "0jzLDe950AY",
+    "url": "https://www.youtube.com/watch?v=0jzLDe950AY",
+    "mentions_count": 1,
+    "total_comment_upvotes": 1,
+    "subreddits": [
+      "ElectricalEngineering"
+    ],
+    "timestamps": [],
+    "comments": [
+      {
+        "subreddit": "ElectricalEngineering",
+        "score": 1,
+        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y5d3qg/aligning_phases_of_two_disparate_ac_wave_forms/19t6jz0nwi0gz/",
+        "body": "If you have some way to affect the frequency of at least one source somewhat, a [PLL](https://www.youtube.com/watch?v=0jzLDe950AY) would work great.\n\nSome large power stations do it manually, there's videos of operators staring at the [synchroscope](https://en.wikipedia.org/wiki/Synchroscope) and hitting the big switch when it's moving very slowly and hits zero"
+      }
+    ],
+    "title": "Introduction to Phase Locked Loops",
+    "channel": "Kenneth Finnegan",
+    "thumbnail_url": "https://i.ytimg.com/vi/0jzLDe950AY/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Phase Locked Loops",
+      "Frequency Synthesis",
+      "Synchronization"
+    ],
+    "format": "Deep-Dive Lecture",
+    "difficulty": "Intermediate",
+    "why_recommended": "Kenneth Finnegan provides a clear and educational explanation of how Phase Locked Loops work, which is fundamental for clock generation and signal synchronization in high-speed digital and RF design.",
+    "is_self_promo": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "igQWdVGZGpI",
+    "url": "https://www.youtube.com/watch?v=igQWdVGZGpI",
+    "mentions_count": 1,
+    "total_comment_upvotes": 1,
+    "subreddits": [
+      "ECE"
+    ],
+    "timestamps": [],
+    "comments": [
+      {
+        "subreddit": "ECE",
+        "score": 1,
+        "permalink": "https://reddit.com/r/ECE/comments/1xp3lqn/creating_projects_as_a_firstyear_ece_student/19s7l8lc5rzt0/",
+        "body": "[https://www.youtube.com/watch?v=O-zNn5k5Bn4](https://www.youtube.com/watch?v=O-zNn5k5Bn4)\n\n[https://www.youtube.com/watch?v=igQWdVGZGpI](https://www.youtube.com/watch?v=igQWdVGZGpI)\n\n[https://www.khanacademy.org/science/electrical-engineering/ee-circuit-analysis-topic](https://www.khanacademy.org/science/electrical-engineering/ee-circuit-analysis-topic)\n\nYup..."
+      }
+    ],
+    "title": "KiCad 9 Hardware Design Tutorial (TI MSPM0) (2/2 PCB) - Phil's Lab #166",
+    "channel": "Phil’s Lab",
+    "thumbnail_url": "https://i.ytimg.com/vi/igQWdVGZGpI/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "KiCad",
+      "PCB Design",
+      "Microcontrollers",
+      "Schematic Capture"
+    ],
+    "format": "Deep-Dive Lecture",
+    "difficulty": "Intermediate",
+    "why_recommended": "Phil's Lab provides exceptional, practical end-to-end hardware design tutorials utilizing professional EDA tools like KiCad, making it highly valuable for practicing PCB layout engineers.",
+    "is_self_promo": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "vgmqUhvQlww",
+    "url": "https://www.youtube.com/watch?v=vgmqUhvQlww",
+    "mentions_count": 1,
+    "total_comment_upvotes": 0,
+    "subreddits": [
+      "ElectricalEngineering"
+    ],
+    "timestamps": [],
+    "comments": [
+      {
+        "subreddit": "ElectricalEngineering",
+        "score": -1,
+        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y5yjfn/in_work_do_you_design_circuits_from_scratch/19t7s4wva8vq9/",
+        "body": "No, never. I worked at a power plant built decades ago. I worked at a medical device company experimenting on both finished products and products in development. You can find some design work with some elements being from scratch but that's not the norm. Especially with a BS.\n\nI had 3 EE labs with weekly projects to build and measure with oscilloscope. I never felt I needed more practice on my own. Plus some with the 2 Computer Engineering courses I had to take. Don't reinvent CMOS or an astable multivibrator or whatever, look at an existing design and understand it. Maybe modify a circuit mad"
+      }
+    ],
+    "title": "Everything is Better: GaN vs Silicon Power Supplies",
+    "channel": "ElectrArc240",
+    "thumbnail_url": "https://i.ytimg.com/vi/vgmqUhvQlww/hqdefault.jpg",
+    "primary_pillar": "Power Electronics (SMPS)",
+    "topics": [
+      "GaN semiconductors",
+      "Silicon power supplies",
+      "Switch-mode power supplies",
+      "Power semiconductor comparison"
+    ],
+    "format": "Deep-Dive Lecture",
+    "difficulty": "Intermediate",
+    "why_recommended": "Compares wide-bandgap GaN technology with traditional silicon in power supplies, offering good engineering perspective on modern SMPS design trade-offs.",
+    "is_self_promo": false,
+    "signal_score": 7
+  }
+]
