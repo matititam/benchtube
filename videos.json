@@ -99,6 +99,26 @@
     "signal_score": 10
   },
   {
+    "video_id": "60RxCiZuD9E",
+    "url": "https://www.youtube.com/watch?v=60RxCiZuD9E",
+    "title": "PCB Stackup Explained - What layer ordering is good or bad and why | Rick Hartley | #HighlightsRF",
+    "channel": "Robert Feranec",
+    "duration": 881,
+    "view_count": 38762,
+    "thumbnail_url": "https://i.ytimg.com/vi/60RxCiZuD9E/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Stackup Design",
+      "Layer Ordering",
+      "Signal Integrity",
+      "Electromagnetic Compatibility"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Rick Hartley explains the critical rules of PCB layer ordering and how proper stackup design impacts signal integrity and EMI.",
+    "is_filler": false,
+    "signal_score": 10
+  },
+  {
     "video_id": "9B66SqaYCZs",
     "url": "https://www.youtube.com/watch?v=9B66SqaYCZs",
     "title": "Must Know This to Understand High Speed PCB Layout Simulation | S-Parameters Explained, Eric Bogatin",
@@ -1071,6 +1091,106 @@
     ],
     "difficulty": "Senior",
     "why_watch": "Learn how to implement real-time impulse response simulations and digital signal processing on STM32 microcontrollers using advanced firmware techniques.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "X-qubBLJDD8",
+    "url": "https://www.youtube.com/watch?v=X-qubBLJDD8",
+    "title": "Do You Design Connector Pinout Correctly? | Eric Bogatin",
+    "channel": "Robert Feranec",
+    "duration": 2936,
+    "view_count": 19000,
+    "thumbnail_url": "https://i.ytimg.com/vi/X-qubBLJDD8/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Connector Pinout Design",
+      "Return Current Paths",
+      "Crosstalk Minimization",
+      "High-Speed Signal Integrity"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Eric Bogatin explains how improper connector pinout design can ruin signal integrity by disrupting return current paths and increasing crosstalk.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "j2YGHZG1bLY",
+    "url": "https://www.youtube.com/watch?v=j2YGHZG1bLY",
+    "title": "How to probe the silicon inside of a chip | Explained by John McMaster",
+    "channel": "Robert Feranec",
+    "duration": 7363,
+    "view_count": 19000,
+    "thumbnail_url": "https://i.ytimg.com/vi/j2YGHZG1bLY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "IC Decapsulation",
+      "Silicon Die Analysis",
+      "Microscopy",
+      "Reverse Engineering"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Watch this to learn the advanced physical techniques used to decapsulate integrated circuits and inspect silicon dies for reverse engineering and failure analysis.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "aNYmOIMt7CY",
+    "url": "https://www.youtube.com/watch?v=aNYmOIMt7CY",
+    "title": "PCB Controlled Impedance - Phil's Lab #171",
+    "channel": "Phil's Lab",
+    "duration": 3072,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/aNYmOIMt7CY/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Controlled Impedance",
+      "Microstrip and Stripline",
+      "Dielectric Stackup Design",
+      "High-Speed Routing"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to calculate and design controlled impedance PCB stackups for high-speed digital and RF applications.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "Poj4V9u9bMg",
+    "url": "https://www.youtube.com/watch?v=Poj4V9u9bMg",
+    "title": "Series Termination Resistor Selection (Practical Demo) - Phil's Lab #155",
+    "channel": "Phil's Lab",
+    "duration": 1151,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Poj4V9u9bMg/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Series Termination",
+      "Transmission Lines",
+      "Reflection Mitigation",
+      "Impedance Matching"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "This tutorial provides a practical demonstration of calculating and selecting series termination resistors to suppress signal reflections on high-speed transmission lines.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "CTPb7etzOmA",
+    "url": "https://www.youtube.com/watch?v=CTPb7etzOmA",
+    "title": "Everyone designing PCB boards needs to watch this - Certification ( FCC & CE )",
+    "channel": "Robert Feranec",
+    "duration": 7287,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/CTPb7etzOmA/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "FCC certification",
+      "CE marking",
+      "Pre-compliance testing",
+      "Regulatory standards"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this to understand the essential FCC and CE certification processes and pre-compliance strategies every PCB designer must navigate before bringing a product to market.",
     "is_filler": false,
     "signal_score": 9
   },
@@ -2782,6 +2902,26 @@
     "signal_score": 8
   },
   {
+    "video_id": "tCulctQqdhM",
+    "url": "https://www.youtube.com/watch?v=tCulctQqdhM",
+    "title": "KiCad 9: Design of a Raspberry PICO IoT device on 4-layer PCB with sensors and more. Complete Guide.",
+    "channel": "made by morten",
+    "duration": 13707,
+    "view_count": 24387,
+    "thumbnail_url": "https://i.ytimg.com/vi/tCulctQqdhM/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 9",
+      "4-Layer PCB Design",
+      "IoT Device Design",
+      "Raspberry Pi Pico Integration"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive tutorial walks through designing a complete 4-layer IoT device using the latest KiCad 9 features, from schematic capture to PCB layout of a Raspberry Pi Pico with sensors.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
     "video_id": "-D-hkFkCH7I",
     "url": "https://www.youtube.com/watch?v=-D-hkFkCH7I",
     "title": "#382: Measuring AM modulation depth/percentage with a digital oscilloscope",
@@ -2974,6 +3114,262 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Learn how to repurpose a transistor curve tracer as an Octopus I/V curve tracer for rapid component debugging and troubleshooting.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "LDe3ZJ16HxQ",
+    "url": "https://www.youtube.com/watch?v=LDe3ZJ16HxQ",
+    "title": "10 Tips for Analog & Mixed & OP Amp Designs",
+    "channel": "Robert Feranec",
+    "duration": 5265,
+    "view_count": 19000,
+    "thumbnail_url": "https://i.ytimg.com/vi/LDe3ZJ16HxQ/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Operational Amplifiers",
+      "Analog Design",
+      "Mixed-Signal Design",
+      "PCB Layout Techniques"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Provides ten practical tips for designing robust analog and mixed-signal circuits using operational amplifiers while minimizing layout-induced errors.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "KEgrTwjWLf0",
+    "url": "https://www.youtube.com/watch?v=KEgrTwjWLf0",
+    "title": "#384: What is the bandwidth of a CW / Morse code signal? (as a function of speed and rise/fall time)",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 704,
+    "view_count": 19000,
+    "thumbnail_url": "https://i.ytimg.com/vi/KEgrTwjWLf0/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Spectral Analysis",
+      "RF Bandwidth",
+      "Pulse Shaping",
+      "CW / Morse Code Signals"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a clear mathematical and practical breakdown of how keying speed and rise/fall times dictate the occupied bandwidth of a continuous wave signal.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "0b1m8txJki8",
+    "url": "https://www.youtube.com/watch?v=0b1m8txJki8",
+    "title": "#350: Adding AGC (automatic gain control) to my QCX+ CW Transceiver kit",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 525,
+    "view_count": 19000,
+    "thumbnail_url": "https://i.ytimg.com/vi/0b1m8txJki8/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Automatic Gain Control (AGC)",
+      "RF Transceiver Modification",
+      "Analog Circuit Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to practically implement an automatic gain control (AGC) circuit to improve the performance of an existing RF transceiver kit.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "xpWwych65vc",
+    "url": "https://www.youtube.com/watch?v=xpWwych65vc",
+    "title": "STM32 USB MIDI Controller Tutorial (TinyUSB) - Phil's Lab #169",
+    "channel": "Phil's Lab",
+    "duration": 1813,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/xpWwych65vc/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "STM32 Microcontrollers",
+      "USB MIDI Protocol",
+      "TinyUSB Stack",
+      "Firmware and Hardware Integration"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to implement a USB MIDI controller from scratch using an STM32 microcontroller and the TinyUSB stack.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "PeDv5FYH5gM",
+    "url": "https://www.youtube.com/watch?v=PeDv5FYH5gM",
+    "title": "From Idea to Mass Production - Explaining the process of electronic product development",
+    "channel": "Robert Feranec",
+    "duration": 8462,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/PeDv5FYH5gM/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Product Development Lifecycle",
+      "Design for Manufacturing",
+      "Component Sourcing",
+      "Mass Production Scaling"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive overview by Robert Feranec outlines the end-to-end process of transitioning an electronic product from initial concept to full-scale manufacturing.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "9lEtkysFGGg",
+    "url": "https://www.youtube.com/watch?v=9lEtkysFGGg",
+    "title": "Don’t design PCB without watching this!",
+    "channel": "Robert Feranec",
+    "duration": 5635,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/9lEtkysFGGg/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Design Best Practices",
+      "High-Speed Layout Guidelines",
+      "Component Placement Strategies",
+      "Signal Integrity Fundamentals"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Robert Feranec provides essential, practical PCB design guidelines and common pitfalls to avoid before finalizing your board layout.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "n5oXtI3jz2I",
+    "url": "https://www.youtube.com/watch?v=n5oXtI3jz2I",
+    "title": "EEVblog 1728 - AC Basics Tutorial Part 6: Impedance, Conductance, Susceptance, Admittance",
+    "channel": "EEVblog",
+    "duration": 960,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/n5oXtI3jz2I/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "AC Circuit Analysis",
+      "Complex Impedance",
+      "Admittance and Susceptance"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This video breaks down the mathematical and physical relationships between impedance, conductance, susceptance, and admittance in AC circuits.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "jMmCB8MOICE",
+    "url": "https://www.youtube.com/watch?v=jMmCB8MOICE",
+    "title": "#408: Distortion using Class A, B, AB and C amplifier types (by request)",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 664,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/jMmCB8MOICE/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Class A Amplifiers",
+      "Class B Amplifiers",
+      "Class AB Amplifiers",
+      "Harmonic Distortion"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand the fundamental differences in distortion characteristics and operational efficiency across Class A, B, AB, and C amplifier topologies.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "VXZH3UE-kSw",
+    "url": "https://www.youtube.com/watch?v=VXZH3UE-kSw",
+    "title": "#406: Current Regulator/Limiting Diodes (JFET) and their applications",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1071,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/VXZH3UE-kSw/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Current Regulator Diodes",
+      "JFET Applications",
+      "Current Limiting Circuits"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Professor Sam Ben-Yaakov provides an in-depth analytical look at the operation and practical circuit applications of JFET-based current regulator and limiting diodes.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "CUSUEr6YGOw",
+    "url": "https://www.youtube.com/watch?v=CUSUEr6YGOw",
+    "title": "#393: Analysis of the RF characteristics of the Baofeng UV-5R Dual Band HT",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 656,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/CUSUEr6YGOw/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "RF Characterization",
+      "Harmonic Suppression",
+      "Spectrum Analyzer Measurements",
+      "Handheld Transceiver Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand the real-world RF performance, harmonic output, and compliance challenges of popular low-cost transceivers through lab measurements.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "UrnRPwrctRE",
+    "url": "https://www.youtube.com/watch?v=UrnRPwrctRE",
+    "title": "Rise & Fall Times (Basics & Measurement) - Phil's Lab #145",
+    "channel": "Phil's Lab",
+    "duration": 1309,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/UrnRPwrctRE/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Rise Time",
+      "Fall Time",
+      "Oscilloscope Measurement",
+      "Signal Integrity"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn the fundamentals of rise and fall times and how to accurately measure them using laboratory equipment to diagnose signal integrity issues.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "ouvPRyUvDw8",
+    "url": "https://www.youtube.com/watch?v=ouvPRyUvDw8",
+    "title": "How To Do Mass Production Testing of Your Board?",
+    "channel": "Robert Feranec",
+    "duration": 5335,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/ouvPRyUvDw8/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Design for Testability (DFT)",
+      "Automated Test Equipment (ATE)",
+      "Production Testing",
+      "Firmware Programming in Manufacturing"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn practical strategies for transitioning a hardware design from prototype to mass production testing using automated test fixtures.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "93ke5wM0gZ0",
+    "url": "https://www.youtube.com/watch?v=93ke5wM0gZ0",
+    "title": "#404: The VFET is a JFET that thinks it is a Triode vacuum tube - aka Static Induction Transistor",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 412,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/93ke5wM0gZ0/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "VFET Characteristics",
+      "Static Induction Transistors",
+      "Analog Circuit Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand the unique operating principles and tube-like characteristics of Vertical Field-Effect Transistors (VFETs) and Static Induction Transistors.",
     "is_filler": false,
     "signal_score": 8
   },
@@ -4642,6 +5038,25 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "This video provides a helpful overview of the Sysjoint SV4401A VNA, demonstrating its practical use and features for RF testing in the lab.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "lEHup1Husrc",
+    "url": "https://www.youtube.com/watch?v=lEHup1Husrc",
+    "title": "#395: Easy to make ground-radial kit for portable radio operations using ribbon cable",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 520,
+    "view_count": 17000,
+    "thumbnail_url": "https://i.ytimg.com/vi/lEHup1Husrc/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Antenna Ground Radials",
+      "Portable Radio Operations",
+      "Ribbon Cable Fabrication"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn how to quickly fabricate a portable ground-radial kit using readily available ribbon cable for field radio operations.",
     "is_filler": false,
     "signal_score": 7
   }
