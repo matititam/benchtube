@@ -1,5 +1,45 @@
 [
   {
+    "video_id": "ySuUZEjARPY",
+    "url": "https://www.youtube.com/watch?v=ySuUZEjARPY",
+    "title": "[LIVE] How to Achieve Proper Grounding - Rick Hartley - Expert Live Training (US)",
+    "channel": "Altium",
+    "duration": 8391,
+    "view_count": 1033415,
+    "thumbnail_url": "https://i.ytimg.com/vi/ySuUZEjARPY/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Grounding Strategies",
+      "Return Current Paths",
+      "EMC/EMI Mitigation",
+      "PCB Layout"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Rick Hartley provides definitive insights into how high-frequency return currents actually flow and how to design proper grounding architectures to prevent EMI.",
+    "is_filler": false,
+    "signal_score": 10
+  },
+  {
+    "video_id": "52fxuRGifLU",
+    "url": "https://www.youtube.com/watch?v=52fxuRGifLU",
+    "title": "How to Decide on Your PCB Layer Ordering, Pouring and Stackup (with Rick Hartley)",
+    "channel": "Robert Feranec",
+    "duration": 4598,
+    "view_count": 279196,
+    "thumbnail_url": "https://i.ytimg.com/vi/52fxuRGifLU/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Layer Stackup Design",
+      "Power and Ground Plane Pouring",
+      "Signal Integrity and Return Paths",
+      "Electromagnetic Compatibility (EMC)"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Rick Hartley provides definitive guidance on PCB layer ordering, stackup design, and plane management to ensure optimal signal integrity and EMI performance.",
+    "is_filler": false,
+    "signal_score": 10
+  },
+  {
     "video_id": "icRzEZF3eZo",
     "url": "https://www.youtube.com/watch?v=icRzEZF3eZo",
     "title": "What Every PCB Designer Should Know - Return Current Path (with Eric Bogatin)",
@@ -16,6 +56,25 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Eric Bogatin clearly explains how return currents actually flow through reference planes to prevent high-speed signal integrity and EMI failures.",
+    "is_filler": false,
+    "signal_score": 10
+  },
+  {
+    "video_id": "vALt6Sd9vlY",
+    "url": "https://www.youtube.com/watch?v=vALt6Sd9vlY",
+    "title": "Ground in PCB Layout - Separate or Not Separate? (with Rick Hartley)",
+    "channel": "Robert Feranec",
+    "duration": 3800,
+    "view_count": 177153,
+    "thumbnail_url": "https://i.ytimg.com/vi/vALt6Sd9vlY/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Ground Planes",
+      "Return Current Paths",
+      "Mixed-Signal Grounding"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Rick Hartley explains why splitting ground planes is almost always a mistake and how high-frequency return currents actually flow through a PCB stackup.",
     "is_filler": false,
     "signal_score": 10
   },
@@ -38,6 +97,26 @@
     "why_watch": "Eric Bogatin demonstrates through practical measurement how a simple PCB layout modification drastically reduces ground bounce and improves signal integrity.",
     "is_filler": false,
     "signal_score": 10
+  },
+  {
+    "video_id": "PlXd3lLZ4vc",
+    "url": "https://www.youtube.com/watch?v=PlXd3lLZ4vc",
+    "title": "KiCad 7 STM32 Bluetooth Hardware Design (2/2 PCB) - Phil's Lab #128",
+    "channel": "Phil's Lab",
+    "duration": 10613,
+    "view_count": 264000,
+    "thumbnail_url": "https://i.ytimg.com/vi/PlXd3lLZ4vc/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 7",
+      "STM32",
+      "Bluetooth Hardware Design",
+      "PCB Layout"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This tutorial provides a comprehensive end-to-end walkthrough of designing a complex STM32 and Bluetooth hardware PCB using KiCad 7.",
+    "is_filler": false,
+    "signal_score": 9
   },
   {
     "video_id": "LO9AO0XTX3M",
@@ -100,6 +179,26 @@
     "signal_score": 9
   },
   {
+    "video_id": "M6_an34wQJk",
+    "url": "https://www.youtube.com/watch?v=M6_an34wQJk",
+    "title": "2-Layer PCB Design Tips - Phil's Lab #137",
+    "channel": "Phil's Lab",
+    "duration": 1947,
+    "view_count": 121000,
+    "thumbnail_url": "https://i.ytimg.com/vi/M6_an34wQJk/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "2-layer PCB design",
+      "Ground plane strategies",
+      "Routing and stackup optimization",
+      "High-speed constraints on minimal layers"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn practical techniques and routing strategies to successfully design complex circuits using constrained 2-layer PCBs.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
     "video_id": "igQWdVGZGpI",
     "url": "https://www.youtube.com/watch?v=igQWdVGZGpI",
     "title": "KiCad 9 Hardware Design Tutorial (TI MSPM0) (2/2 PCB) - Phil's Lab #166",
@@ -116,6 +215,26 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Learn complete end-to-end PCB layout techniques using the latest KiCad 9 features for a TI MSPM0 microcontroller design.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "QAOEtfvCaMw",
+    "url": "https://www.youtube.com/watch?v=QAOEtfvCaMw",
+    "title": "PCB Stack-Up and Build-Up - Phil's Lab #56",
+    "channel": "Phil’s Lab",
+    "duration": 1215,
+    "view_count": 99963,
+    "thumbnail_url": "https://i.ytimg.com/vi/QAOEtfvCaMw/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Stack-Up Design",
+      "Layer Build-Up",
+      "Impedance Control",
+      "Signal Integrity"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Phil explains the fundamentals of designing high-performance PCB stack-ups and layer build-ups to ensure controlled impedance and signal integrity.",
     "is_filler": false,
     "signal_score": 9
   },
@@ -197,6 +316,26 @@
     "why_watch": "Learn how to architect and route a complex high-speed USB-to-Ethernet adapter board following rigorous signal integrity and layout practices.",
     "is_filler": false,
     "signal_score": 9
+  },
+  {
+    "video_id": "oci89u-sL0s",
+    "url": "https://www.youtube.com/watch?v=oci89u-sL0s",
+    "title": "EEVblog 1770 - Rigol RSA800 Real Time Spectrum Analyser TEARDOWN + Reverse Engineering",
+    "channel": "EEVblog",
+    "duration": 3127,
+    "view_count": 156000,
+    "thumbnail_url": "https://i.ytimg.com/vi/oci89u-sL0s/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Spectrum Analyzers",
+      "Hardware Teardown",
+      "Reverse Engineering",
+      "RF Test Equipment"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to understand the internal architecture, component selection, and RF layout techniques used inside a modern real-time spectrum analyzer.",
+    "is_filler": false,
+    "signal_score": 8
   },
   {
     "video_id": "sqQzBxfECj4",
@@ -378,6 +517,102 @@
     "signal_score": 7
   },
   {
+    "video_id": "cmRGhoF_ZEM",
+    "url": "https://www.youtube.com/watch?v=cmRGhoF_ZEM",
+    "title": "The Most Important Motor for our Electrical Future?! (PMSM) EB#63",
+    "channel": "GreatScott!",
+    "duration": 609,
+    "view_count": 997000,
+    "thumbnail_url": "https://i.ytimg.com/vi/cmRGhoF_ZEM/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Permanent Magnet Synchronous Motors",
+      "Motor Control",
+      "Inverter Topologies"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Provides a high-level overview of Permanent Magnet Synchronous Motors (PMSMs) and their growing importance in modern electrical power systems and electric vehicles.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "kcmpGbR6xZc",
+    "url": "https://www.youtube.com/watch?v=kcmpGbR6xZc",
+    "title": "USB-C Just got Even Better! (PPS)",
+    "channel": "GreatScott!",
+    "duration": 715,
+    "view_count": 640000,
+    "thumbnail_url": "https://i.ytimg.com/vi/kcmpGbR6xZc/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "USB Power Delivery",
+      "Programmable Power Supply (PPS)",
+      "DC-DC Conversion",
+      "Battery Charging"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand how USB-C Programmable Power Supply (PPS) enables dynamic voltage and current negotiation for efficient battery charging and power delivery.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "ZikvlsVDiQY",
+    "url": "https://www.youtube.com/watch?v=ZikvlsVDiQY",
+    "title": "Your USB-C Cable STILL Sucks — I Built a Better One? (DIY or Buy)",
+    "channel": "GreatScott!",
+    "duration": 699,
+    "view_count": 593000,
+    "thumbnail_url": "https://i.ytimg.com/vi/ZikvlsVDiQY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "USB-C Protocol & Pinout",
+      "Cable Impedance & E-Marker Chips",
+      "DIY Cable Construction"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand the internal complexity of USB-C cables, including CC lines and e-markers, to evaluate DIY vs commercial options.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "7er194F4erE",
+    "url": "https://www.youtube.com/watch?v=7er194F4erE",
+    "title": "My Wind Generator Was Useless....Until NOW! (MPPT)",
+    "channel": "GreatScott!",
+    "duration": 722,
+    "view_count": 517000,
+    "thumbnail_url": "https://i.ytimg.com/vi/7er194F4erE/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Maximum Power Point Tracking (MPPT)",
+      "Wind Turbine Generation",
+      "DC-DC Power Conversion"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn how MPPT algorithms optimize power extraction from small-scale wind generators compared to direct resistive loading.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "Y6ZND7Ed70k",
+    "url": "https://www.youtube.com/watch?v=Y6ZND7Ed70k",
+    "title": "Not a Microcontroller!...This is Better?! (PLC) EB#62",
+    "channel": "GreatScott!",
+    "duration": 634,
+    "view_count": 494000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Y6ZND7Ed70k/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Programmable Logic Controllers",
+      "Industrial Automation",
+      "Microcontroller vs PLC Comparison"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This video introduces Programmable Logic Controllers (PLCs) as a robust alternative to microcontrollers for industrial automation projects.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
     "video_id": "d9_-lQq8ShE",
     "url": "https://www.youtube.com/watch?v=d9_-lQq8ShE",
     "title": "KiCad for Beginners | Step by Step Tutorial to get started | 2025",
@@ -417,6 +652,64 @@
     "signal_score": 7
   },
   {
+    "video_id": "Q_5bna_cyBw",
+    "url": "https://www.youtube.com/watch?v=Q_5bna_cyBw",
+    "title": "I Found the Secret to WiFi Antennas! EB#68",
+    "channel": "GreatScott!",
+    "duration": 662,
+    "view_count": 389000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Q_5bna_cyBw/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "Antenna Design",
+      "RF Impedance Matching",
+      "WiFi and ISM Band Tuning"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a practical, hands-on introduction to PCB trace antennas and impedance matching techniques for 2.4 GHz WiFi applications.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "nDEGqme5Z4g",
+    "url": "https://www.youtube.com/watch?v=nDEGqme5Z4g",
+    "title": "EEVblog 1771 - A Tricky OpAmp Exam Question",
+    "channel": "EEVblog",
+    "duration": 1720,
+    "view_count": 362000,
+    "thumbnail_url": "https://i.ytimg.com/vi/nDEGqme5Z4g/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Operational Amplifiers",
+      "Analog Circuit Design",
+      "Circuit Analysis"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to understand the nuances of op-amp behavior and circuit analysis through a challenging engineering exam problem.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "kzuOezZ_quI",
+    "url": "https://www.youtube.com/watch?v=kzuOezZ_quI",
+    "title": "Cheapest Inverter + Premium Parts = Surprising Results!",
+    "channel": "GreatScott!",
+    "duration": 713,
+    "view_count": 262000,
+    "thumbnail_url": "https://i.ytimg.com/vi/kzuOezZ_quI/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Inverter Design",
+      "Component Selection",
+      "Efficiency Testing",
+      "Power Conversion"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "GreatScott! investigates whether pairing a cheap inverter design with premium internal components yields measurable performance and efficiency improvements.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
     "video_id": "8JnHdr30v4g",
     "url": "https://www.youtube.com/watch?v=8JnHdr30v4g",
     "title": "EEVblog 1780 - Ledger Hardware Supply Chain Attack Examined",
@@ -432,6 +725,85 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Understand the vectors and implications of a sophisticated hardware supply chain attack on secure cryptographic devices.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "LOIVrVVYBfA",
+    "url": "https://www.youtube.com/watch?v=LOIVrVVYBfA",
+    "title": "Is it IMPOSSIBLE to make the Ultimate USB-C Cable? (Shielding) EB#64",
+    "channel": "GreatScott!",
+    "duration": 657,
+    "view_count": 204000,
+    "thumbnail_url": "https://i.ytimg.com/vi/LOIVrVVYBfA/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "USB-C Cable Construction",
+      "Shielding Effectiveness",
+      "High-Speed Signal Integrity"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand the practical challenges of cable shielding and signal integrity required to manufacture a fully compliant USB-C cable.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "YzfEdZtpABI",
+    "url": "https://www.youtube.com/watch?v=YzfEdZtpABI",
+    "title": "The Amazing Secret in every Battery! (Fuel Gauge) EB#66",
+    "channel": "GreatScott!",
+    "duration": 663,
+    "view_count": 195000,
+    "thumbnail_url": "https://i.ytimg.com/vi/YzfEdZtpABI/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Battery Management Systems",
+      "Fuel Gauge ICs",
+      "State of Charge Estimation",
+      "I2C Communication"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand the internal workings of battery fuel gauge ICs and how they accurately report state of charge using current integration and voltage monitoring.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "-fSjLF4u4kE",
+    "url": "https://www.youtube.com/watch?v=-fSjLF4u4kE",
+    "title": "This Forgotten Transistor is Making a Comeback?! (JFET) EB#67",
+    "channel": "GreatScott!",
+    "duration": 608,
+    "view_count": 191000,
+    "thumbnail_url": "https://i.ytimg.com/vi/-fSjLF4u4kE/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "JFET Characteristics",
+      "Analog Circuit Design",
+      "Transistor Applications",
+      "Semiconductor History"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand the unique operating characteristics of JFETs and why this legacy transistor is finding new niche applications in modern analog design.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "22ZmmZ67SMY",
+    "url": "https://www.youtube.com/watch?v=22ZmmZ67SMY",
+    "title": "EEVblog 1752 - Texas Instruments SCREWED UP the NE5532!",
+    "channel": "EEVblog",
+    "duration": 1655,
+    "view_count": 182000,
+    "thumbnail_url": "https://i.ytimg.com/vi/22ZmmZ67SMY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Op-Amps",
+      "Analog Integrated Circuits",
+      "Reverse Engineering",
+      "Component Analysis"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Dave Jones investigates specifications and performance anomalies of the classic NE5532 operational amplifier to uncover manufacturing or documentation discrepancies.",
     "is_filler": false,
     "signal_score": 7
   },
@@ -456,6 +828,25 @@
     "signal_score": 7
   },
   {
+    "video_id": "ajKES2dd5BM",
+    "url": "https://www.youtube.com/watch?v=ajKES2dd5BM",
+    "title": "This Board knows Where You Are! (UWB) EB#65",
+    "channel": "GreatScott!",
+    "duration": 680,
+    "view_count": 173000,
+    "thumbnail_url": "https://i.ytimg.com/vi/ajKES2dd5BM/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Ultra-Wideband (UWB)",
+      "Real-Time Location Systems",
+      "RF Modules"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Provides a practical introduction to Ultra-Wideband technology and how distance measurement works using radio frequency modules.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
     "video_id": "zkjdM56bA2M",
     "url": "https://www.youtube.com/watch?v=zkjdM56bA2M",
     "title": "Stop Trusting Breadboards! Here’s Why!",
@@ -472,6 +863,26 @@
     ],
     "difficulty": "Beginner",
     "why_watch": "Understand the electrical limitations of solderless breadboards such as stray capacitance and high parasitic inductance that cause unexpected circuit behavior.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "n5KC1TlKKwQ",
+    "url": "https://www.youtube.com/watch?v=n5KC1TlKKwQ",
+    "title": "Stopping a WiFi Jammer and Other Radiation Is Easy?",
+    "channel": "GreatScott!",
+    "duration": 657,
+    "view_count": 134000,
+    "thumbnail_url": "https://i.ytimg.com/vi/n5KC1TlKKwQ/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "RF Jamming",
+      "Electromagnetic Radiation",
+      "Spectrum Analysis",
+      "EMC Shielding"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand the fundamentals of RF emissions, how Wi-Fi jammers operate, and practical methods for containing or detecting electromagnetic radiation.",
     "is_filler": false,
     "signal_score": 7
   },
