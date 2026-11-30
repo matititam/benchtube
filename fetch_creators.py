@@ -12,12 +12,13 @@ DROPPED_FILE = "dropped_ids.json"
 
 # Direct channel feeds (top recent/popular videos)
 CHANNEL_SOURCES = [
-    ("Phil's Lab", "https://www.youtube.com/@PhilsLab/videos", 50),
-    ("Robert Feranec", "https://www.youtube.com/@RobertFeranec/videos", 40),
-    ("Altium Academy", "https://www.youtube.com/@AltiumAcademy/videos", 50),
-    ("GreatScott!", "https://www.youtube.com/@greatscottlab/videos", 50),
-    ("EEVblog", "https://www.youtube.com/@EEVblog/videos", 50),
-    ("w2aew", "https://www.youtube.com/@w2aew/videos", 50),
+    ("Phil's Lab", "https://www.youtube.com/@PhilsLab/videos", 100),
+    ("Robert Feranec", "https://www.youtube.com/@RobertFeranec/videos", 100),
+    ("Altium Academy", "https://www.youtube.com/@AltiumAcademy/videos", 100),
+    ("GreatScott!", "https://www.youtube.com/@greatscottlab/videos", 100),
+    ("EEVblog", "https://www.youtube.com/@EEVblog/videos", 100),
+    ("Sam Ben-Yaakov", "https://www.youtube.com/@w2aew/videos", 100),
+    ("w2aew", "https://www.youtube.com/@w2aew/videos", 100),
 ]
 
 # Targeted searches for legends whose best talks live across multiple channels
