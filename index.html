@@ -3,97 +3,182 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BenchTube — Hardware Engineering Video Vault</title>
+  <title>BenchTube — Hardware Engineering</title>
   <style>
     :root {
-      --bg: #0d1117;
-      --surface: #161b22;
-      --border: #30363d;
-      --text: #e6edf3;
-      --muted: #8b949e;
-      --accent: #3fb950;
-      --accent-dim: rgba(63, 185, 80, 0.14);
-      --blue: #58a6ff;
+      --bg: #0f0f0f;
+      --surface: #181818;
+      --surface-hover: #242424;
+      --border: #2a2a2a;
+      --text: #f1f1f1;
+      --muted: #9a9a9a;
+      --accent: #ff6600;
+      --green: #3fb950;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.45;
     }
+
+    /* Top Header */
     header {
-      position: sticky; top: 0; z-index: 20;
-      background: rgba(13, 17, 23, 0.94);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-      padding: 14px 20px;
+      position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 30;
+      background: var(--bg);
+      border-bottom: 1px solid #1f1f1f;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 18px; gap: 16px;
     }
-    .header-inner {
-      max-width: 1320px; margin: 0 auto;
-      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+    .header-left { display: flex; align-items: center; gap: 14px; }
+    .menu-btn {
+      background: transparent; border: none; color: var(--text);
+      font-size: 1.25rem; cursor: pointer; padding: 6px 8px; border-radius: 50%;
     }
-    .logo { font-size: 1.25rem; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+    .menu-btn:hover { background: var(--surface-hover); }
+    .logo { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.3px; cursor: pointer; }
     .logo span { color: var(--accent); }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; flex: 1; justify-content: flex-end; }
-    input, select {
-      background: var(--surface); color: var(--text);
-      border: 1px solid var(--border); border-radius: 8px;
-      padding: 8px 12px; font-size: 0.9rem; outline: none;
-    }
-    input { min-width: 220px; flex: 0 1 300px; }
-    input:focus, select:focus { border-color: var(--accent); }
 
-    .tabs {
-      max-width: 1320px; margin: 16px auto 0; padding: 0 20px;
-      display: flex; flex-wrap: wrap; gap: 8px;
+    .search-wrap {
+      flex: 1; max-width: 560px; display: flex; align-items: center;
     }
-    .tab {
-      background: var(--surface); color: var(--muted);
-      border: 1px solid var(--border); border-radius: 999px;
-      padding: 6px 14px; font-size: 0.84rem; cursor: pointer; transition: 0.15s;
+    .search-wrap input {
+      width: 100%; background: #121212; color: var(--text);
+      border: 1px solid var(--border); border-right: none;
+      border-radius: 20px 0 0 20px; padding: 8px 16px; font-size: 0.92rem; outline: none;
     }
-    .tab:hover { color: var(--text); border-color: #6e7681; }
-    .tab.active { background: var(--accent-dim); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+    .search-wrap input:focus { border-color: #4a4a4a; }
+    .search-wrap button {
+      background: #222; color: var(--text); border: 1px solid var(--border);
+      border-radius: 0 20px 20px 0; padding: 8px 18px; cursor: pointer; font-size: 0.92rem;
+    }
+    .search-wrap button:hover { background: #2c2c2c; }
+    .header-right { width: 120px; text-align: right; font-size: 0.8rem; color: var(--muted); }
 
-    main { max-width: 1320px; margin: 20px auto 60px; padding: 0 20px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 18px; }
+    /* App Shell */
+    .shell { display: flex; padding-top: 56px; min-height: 100vh; }
+
+    /* Left Sidebar */
+    aside {
+      width: 220px; flex-shrink: 0;
+      position: fixed; top: 56px; bottom: 0; left: 0;
+      background: var(--bg); padding: 12px 10px;
+      overflow-y: auto; border-right: 1px solid #1a1a1a;
+      transition: transform 0.2s ease;
+    }
+    body.sidebar-collapsed aside { transform: translateX(-220px); }
+    body.sidebar-collapsed main { margin-left: 0; }
+
+    .nav-item {
+      display: flex; align-items: center; gap: 14px;
+      padding: 10px 14px; border-radius: 10px; cursor: pointer;
+      color: var(--text); font-size: 0.9rem; margin-bottom: 2px;
+      transition: background 0.12s;
+    }
+    .nav-item:hover { background: var(--surface); }
+    .nav-item.active { background: var(--surface-hover); font-weight: 600; }
+    .nav-icon { width: 20px; text-align: center; font-size: 1rem; }
+    .nav-count { margin-left: auto; font-size: 0.78rem; color: var(--muted); }
+    .nav-divider { height: 1px; background: #222; margin: 10px 8px; }
+    .nav-section-label {
+      font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); padding: 6px 14px 4px;
+    }
+
+    /* Main Content Area */
+    main {
+      margin-left: 220px; flex: 1; padding: 24px 28px 60px;
+      transition: margin-left 0.2s ease; min-width: 0;
+    }
+    .page-header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 16px;
+    }
+    .page-title { font-size: 1.5rem; font-weight: 700; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .pill {
+      background: #222; color: var(--text); border: none; border-radius: 20px;
+      padding: 7px 14px; font-size: 0.84rem; cursor: pointer; font-weight: 500;
+    }
+    .pill:hover { background: #303030; }
+    .pill.active { background: var(--text); color: #0f0f0f; font-weight: 600; }
+
+    /* HackerTube Multi-Column Categories Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+      align-items: start;
+    }
+    .cat-card {
+      background: var(--surface);
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .cat-card-head {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+      font-size: 1rem; font-weight: 700; color: var(--text);
+      padding-bottom: 12px; margin-bottom: 8px; border-bottom: 1px solid #242424;
+      cursor: pointer;
+    }
+    .cat-card-head:hover { color: var(--accent); }
+    .cat-card-head .cnt { font-size: 0.82rem; font-weight: 500; color: var(--muted); }
+    .topic-row {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+      padding: 6px 6px; border-radius: 6px; cursor: pointer;
+      font-size: 0.85rem; color: #b5b5b5;
+    }
+    .topic-row:hover { background: var(--surface-hover); color: var(--text); }
+    .topic-row .cnt { font-size: 0.8rem; color: #777; flex-shrink: 0; }
+
+    /* Video Grid */
+    .vid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-      overflow: hidden; display: flex; flex-direction: column; cursor: pointer; transition: transform 0.15s, border-color 0.15s;
+      background: transparent; border-radius: 12px; overflow: hidden;
+      display: flex; flex-direction: column; cursor: pointer;
     }
-    .card:hover { transform: translateY(-2px); border-color: #6e7681; }
-    .thumb-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; }
-    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .badge-duration {
+    .thumb-wrap {
+      position: relative; aspect-ratio: 16 / 9; background: #000;
+      border-radius: 12px; overflow: hidden;
+    }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.2s; }
+    .card:hover .thumb-wrap img { transform: scale(1.03); }
+    .badge-dur {
       position: absolute; bottom: 8px; right: 8px;
-      background: rgba(0,0,0,0.85); color: #fff; font-size: 0.75rem;
+      background: rgba(0,0,0,0.85); color: #fff; font-size: 0.74rem;
       padding: 2px 6px; border-radius: 4px; font-weight: 600;
     }
-    .badge-score {
+    .badge-sig {
       position: absolute; top: 8px; left: 8px;
-      background: rgba(13,17,23,0.88); color: var(--accent); border: 1px solid var(--accent);
-      font-size: 0.74rem; padding: 2px 8px; border-radius: 6px; font-weight: 600;
+      background: rgba(15,15,15,0.88); color: var(--green);
+      border: 1px solid rgba(63,185,80,0.5);
+      font-size: 0.72rem; padding: 2px 7px; border-radius: 6px; font-weight: 600;
     }
-    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-    .card-title { font-size: 0.98rem; font-weight: 600; line-height: 1.35; }
-    .card-meta { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 0.83rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
-    .tag {
-      font-size: 0.74rem; padding: 3px 8px; border-radius: 6px;
-      background: #21262d; color: #c9d1d9; border: 1px solid var(--border);
+    .card-body { padding: 10px 4px 4px; display: flex; flex-direction: column; gap: 4px; }
+    .card-title { font-size: 0.94rem; font-weight: 600; line-height: 1.35; color: var(--text); }
+    .card-meta { font-size: 0.82rem; color: var(--muted); }
+    .card-actions { display: flex; gap: 8px; margin-top: 6px; align-items: center; }
+    .chip-btn {
+      background: #1f1f1f; color: var(--muted); border: 1px solid #2c2c2c;
+      border-radius: 6px; padding: 3px 8px; font-size: 0.74rem; cursor: pointer;
     }
-    .tag.pillar { color: var(--blue); border-color: rgba(88,166,255,0.35); background: rgba(88,166,255,0.08); }
-    .save-btn {
-      background: transparent; color: var(--muted); border: 1px solid var(--border);
-      border-radius: 6px; padding: 3px 8px; font-size: 0.76rem; cursor: pointer;
+    .chip-btn:hover { color: var(--text); border-color: #444; }
+    .chip-btn.on { color: var(--accent); border-color: var(--accent); }
+    .pillar-label {
+      margin-left: auto; font-size: 0.72rem; color: #8ab4f8;
+      background: rgba(138,180,248,0.1); padding: 2px 7px; border-radius: 6px;
     }
-    .save-btn.saved { color: #f2cc60; border-color: #f2cc60; }
 
-    /* Modal */
+    /* Modal Player */
     .modal-bg {
-      position: fixed; inset: 0; background: rgba(0,0,0,0.82);
-      display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px;
+      position: fixed; inset: 0; background: rgba(0,0,0,0.85);
+      display: none; align-items: center; justify-content: center; z-index: 60; padding: 16px;
     }
     .modal-bg.open { display: flex; }
     .modal {
@@ -104,60 +189,62 @@
       display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
       padding: 16px 20px; border-bottom: 1px solid var(--border);
     }
-    .modal-head h2 { font-size: 1.1rem; }
+    .modal-head h2 { font-size: 1.08rem; }
     .close-btn {
-      background: #21262d; color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 4px 10px; cursor: pointer; font-size: 1rem;
+      background: #262626; color: var(--text); border: none;
+      border-radius: 8px; padding: 5px 11px; cursor: pointer; font-size: 1rem;
     }
     .player-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; }
     .player-wrap iframe { width: 100%; height: 100%; border: 0; }
-    .modal-info { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .modal-info { padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; }
     .takeaway {
-      background: var(--accent-dim); border-left: 3px solid var(--accent);
-      padding: 10px 14px; border-radius: 6px; font-size: 0.92rem;
+      background: rgba(255,102,0,0.08); border-left: 3px solid var(--accent);
+      padding: 10px 14px; border-radius: 6px; font-size: 0.9rem;
     }
-    .yt-link { color: var(--blue); text-decoration: none; font-size: 0.88rem; }
-    .yt-link:hover { text-decoration: underline; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { font-size: 0.75rem; background: #242424; color: #ccc; padding: 3px 9px; border-radius: 6px; }
+    .yt-link { color: var(--accent); text-decoration: none; font-size: 0.88rem; font-weight: 500; }
     .empty { text-align: center; color: var(--muted); padding: 60px 20px; }
+
+    @media (max-width: 780px) {
+      aside { transform: translateX(-220px); z-index: 25; }
+      body.sidebar-open aside { transform: translateX(0); }
+      main { margin-left: 0; padding: 18px 14px 50px; }
+      .header-right { display: none; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <div class="header-inner">
-      <div class="logo">⚡ Bench<span>Tube</span></div>
-      <div class="controls">
-        <input id="search" type="search" placeholder="Search titles, creators, topics..." />
-        <select id="creatorFilter"><option value="ALL">All Creators</option></select>
-        <select id="sortBy">
-          <option value="signal">Sort: Highest Signal</option>
-          <option value="views">Sort: Most Viewed</option>
-          <option value="short">Sort: Shortest First</option>
-          <option value="long">Sort: Longest First</option>
-        </select>
-      </div>
+    <div class="header-left">
+      <button class="menu-btn" id="menuBtn" title="Toggle sidebar">☰</button>
+      <div class="logo" id="logoBtn">Bench<span>Tube</span></div>
     </div>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search titles, creators, topics..." />
+      <button id="searchBtn">🔍</button>
+    </div>
+    <div class="header-right" id="vaultCount"></div>
   </header>
 
-  <div class="tabs" id="pillarTabs"></div>
-
-  <main>
-    <div class="grid" id="grid"></div>
-    <div class="empty" id="empty" style="display:none;">No videos match your filter.</div>
-  </main>
+  <div class="shell">
+    <aside id="sidebar"></aside>
+    <main id="main"></main>
+  </div>
 
   <div class="modal-bg" id="modalBg">
     <div class="modal">
       <div class="modal-head">
         <div>
           <h2 id="mTitle"></h2>
-          <div id="mSub" style="color:var(--muted); font-size:0.85rem; margin-top:4px;"></div>
+          <div id="mSub" style="color:var(--muted); font-size:0.84rem; margin-top:4px;"></div>
         </div>
         <button class="close-btn" id="closeModal">✕</button>
       </div>
       <div class="player-wrap"><iframe id="mFrame" allowfullscreen allow="autoplay; encrypted-media"></iframe></div>
       <div class="modal-info">
         <div class="takeaway" id="mWhy"></div>
-        <div class="tags" id="mTags"></div>
+        <div class="tag-row" id="mTags"></div>
         <a class="yt-link" id="mLink" target="_blank" rel="noopener">Open directly on YouTube ↗</a>
       </div>
     </div>
@@ -165,134 +252,231 @@
 
   <script>
     let allVideos = [];
-    let activePillar = "ALL";
-    const savedKey = "benchtube_saved_v2";
-    const getSaved = () => new Set(JSON.parse(localStorage.getItem(savedKey) || "[]"));
-    const setSaved = (set) => localStorage.setItem(savedKey, JSON.stringify([...set]));
+    let state = {
+      view: "categories", // home | longs | liked | history | watchlater | categories | creator
+      pillarFilter: null,
+      topicFilter: null,
+      creatorFilter: null,
+      subPill: "all",     // all | longs | top
+      query: ""
+    };
 
-    function fmtDuration(sec) {
+    const store = {
+      get: (k) => JSON.parse(localStorage.getItem("bt_" + k) || "[]"),
+      set: (k, arr) => localStorage.setItem("bt_" + k, JSON.stringify(arr)),
+      toggle: (k, id) => {
+        const s = new Set(store.get(k));
+        s.has(id) ? s.delete(id) : s.add(id);
+        store.set(k, [...s]);
+      },
+      addHistory: (id) => {
+        const arr = store.get("history").filter(x => x !== id);
+        arr.unshift(id);
+        store.set("history", arr.slice(0, 100));
+      }
+    };
+
+    const fmtDur = (sec) => {
       if (!sec) return "";
-      const h = Math.floor(sec / 3600);
-      const m = Math.floor((sec % 3600) / 60);
-      const s = sec % 60;
-      const pad = (n) => String(n).padStart(2, "0");
-      return h ? `${h}:${pad(m)}:${pad(s)}` : `${m}:${pad(s)}`;
-    }
-    function fmtViews(n) {
-      if (!n) return "";
-      if (n >= 1e6) return (n / 1e6).toFixed(1) + "M views";
-      if (n >= 1e3) return Math.round(n / 1e3) + "K views";
-      return n + " views";
-    }
+      const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+      const p = (n) => String(n).padStart(2, "0");
+      return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`;
+    };
+    const fmtViews = (n) => !n ? "" : n >= 1e6 ? (n/1e6).toFixed(1)+"M views" : n >= 1e3 ? Math.round(n/1e3)+"K views" : n+" views";
 
-    function buildFilters() {
-      const saved = getSaved();
-      const counts = {};
-      const creators = new Set();
-      allVideos.forEach(v => {
-        const p = v.primary_pillar || "Uncategorized";
-        counts[p] = (counts[p] || 0) + 1;
-        if (v.channel) creators.add(v.channel);
-      });
+    function renderSidebar() {
+      const liked = store.get("liked").length;
+      const hist = store.get("history").length;
+      const wl = store.get("watchlater").length;
+      const creators = [...new Set(allVideos.map(v => v.channel).filter(Boolean))].sort();
 
-      const tabsEl = document.getElementById("pillarTabs");
-      const pillars = ["ALL", ...Object.keys(counts).sort(), "SAVED"];
-      tabsEl.innerHTML = pillars.map(p => {
-        const label = p === "ALL" ? `All (${allVideos.length})`
-          : p === "SAVED" ? `Watch Later (${saved.size})`
-          : `${p} (${counts[p]})`;
-        return `<button class="tab ${activePillar === p ? "active" : ""}" data-pillar="${p}">${label}</button>`;
-      }).join("");
+      const nav = [
+        { id: "home", icon: "🏠", label: "Home" },
+        { id: "longs", icon: "📺", label: "Longs (20m+)" },
+        { id: "liked", icon: "👍", label: "Liked", count: liked },
+        { id: "history", icon: "🕒", label: "History", count: hist },
+        { id: "watchlater", icon: "⏱️", label: "Watch later", count: wl },
+        { id: "categories", icon: "⊞", label: "Categories" },
+      ];
 
-      tabsEl.querySelectorAll(".tab").forEach(btn => {
-        btn.onclick = () => { activePillar = btn.dataset.pillar; buildFilters(); render(); };
-      });
+      const aside = document.getElementById("sidebar");
+      aside.innerHTML =
+        nav.map(n => `
+          <div class="nav-item ${state.view === n.id && !state.pillarFilter && !state.creatorFilter ? "active" : ""}" data-view="${n.id}">
+            <span class="nav-icon">${n.icon}</span>
+            <span>${n.label}</span>
+            ${n.count ? `<span class="nav-count">${n.count}</span>` : ""}
+          </div>`).join("") +
+        `<div class="nav-divider"></div><div class="nav-section-label">Creators</div>` +
+        creators.map(c => `
+          <div class="nav-item ${state.creatorFilter === c ? "active" : ""}" data-creator="${c}">
+            <span class="nav-icon">⚡</span>
+            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${c}</span>
+          </div>`).join("");
 
-      const creatorSel = document.getElementById("creatorFilter");
-      const currentCreator = creatorSel.value;
-      creatorSel.innerHTML = `<option value="ALL">All Creators (${creators.size})</option>` +
-        [...creators].sort((a, b) => a.localeCompare(b)).map(c => `<option value="${c}">${c}</option>`).join("");
-      if ([...creators].includes(currentCreator)) creatorSel.value = currentCreator;
-    }
-
-    function render() {
-      const q = document.getElementById("search").value.trim().toLowerCase();
-      const creator = document.getElementById("creatorFilter").value;
-      const sort = document.getElementById("sortBy").value;
-      const saved = getSaved();
-
-      let list = allVideos.filter(v => {
-        if (activePillar === "SAVED" && !saved.has(v.video_id)) return false;
-        if (activePillar !== "ALL" && activePillar !== "SAVED" && (v.primary_pillar || "Uncategorized") !== activePillar) return false;
-        if (creator !== "ALL" && v.channel !== creator) return false;
-        if (q) {
-          const hay = [v.title, v.channel, v.primary_pillar, v.why_watch, v.why_recommended, ...(v.topics || [])].join(" ").toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
-
-      list.sort((a, b) => {
-        if (sort === "views") return (b.view_count || 0) - (a.view_count || 0);
-        if (sort === "short") return (a.duration || 999999) - (b.duration || 999999);
-        if (sort === "long") return (b.duration || 0) - (a.duration || 0);
-        return (b.signal_score || 0) - (a.signal_score || 0) || (b.view_count || 0) - (a.view_count || 0);
-      });
-
-      const grid = document.getElementById("grid");
-      document.getElementById("empty").style.display = list.length ? "none" : "block";
-
-      grid.innerHTML = list.map(v => {
-        const isSaved = saved.has(v.video_id);
-        const dur = fmtDuration(v.duration);
-        const views = fmtViews(v.view_count);
-        return `
-          <div class="card" data-id="${v.video_id}">
-            <div class="thumb-wrap">
-              <img src="${v.thumbnail_url}" alt="" loading="lazy" />
-              ${v.signal_score ? `<div class="badge-score">Signal ${v.signal_score}/10</div>` : ""}
-              ${dur ? `<div class="badge-duration">${dur}</div>` : ""}
-            </div>
-            <div class="card-body">
-              <div class="card-title">${v.title}</div>
-              <div class="card-meta">
-                <span>${v.channel || ""}${views ? " · " + views : ""}</span>
-                <button class="save-btn ${isSaved ? "saved" : ""}" data-save="${v.video_id}">${isSaved ? "★ Saved" : "☆ Save"}</button>
-              </div>
-              <div class="tags">
-                ${v.primary_pillar ? `<span class="tag pillar">${v.primary_pillar}</span>` : ""}
-                ${v.difficulty ? `<span class="tag">${v.difficulty}</span>` : ""}
-              </div>
-            </div>
-          </div>`;
-      }).join("");
-
-      grid.querySelectorAll(".save-btn").forEach(btn => {
-        btn.onclick = (e) => {
-          e.stopPropagation();
-          const s = getSaved();
-          const id = btn.dataset.save;
-          s.has(id) ? s.delete(id) : s.add(id);
-          setSaved(s);
-          buildFilters();
+      aside.querySelectorAll("[data-view]").forEach(el => {
+        el.onclick = () => {
+          state.view = el.dataset.view;
+          state.pillarFilter = null;
+          state.topicFilter = null;
+          state.creatorFilter = null;
           render();
         };
       });
-
-      grid.querySelectorAll(".card").forEach(card => {
-        card.onclick = () => openModal(allVideos.find(v => v.video_id === card.dataset.id));
+      aside.querySelectorAll("[data-creator]").forEach(el => {
+        el.onclick = () => {
+          state.view = "creator";
+          state.creatorFilter = el.dataset.creator;
+          state.pillarFilter = null;
+          state.topicFilter = null;
+          render();
+        };
       });
+    }
+
+    function renderCategoriesView(main) {
+      let pool = allVideos;
+      if (state.subPill === "longs") pool = pool.filter(v => (v.duration || 0) >= 1200);
+      if (state.subPill === "top") pool = pool.filter(v => (v.signal_score || 0) >= 9);
+
+      // Group by Primary Pillar -> Topics
+      const pillars = {};
+      pool.forEach(v => {
+        const p = v.primary_pillar || "General Electronics";
+        if (!pillars[p]) pillars[p] = { count: 0, topics: {} };
+        pillars[p].count++;
+        (v.topics || []).forEach(t => {
+          pillars[p].topics[t] = (pillars[p].topics[t] || 0) + 1;
+        });
+      });
+
+      const sortedPillars = Object.entries(pillars).sort((a, b) => b[1].count - a[1].count);
+
+      main.innerHTML = `
+        <div class="page-header"><div class="page-title">Categories</div></div>
+        <div class="pills">
+          <button class="pill ${state.subPill === "all" ? "active" : ""}" data-sp="all">All videos</button>
+          <button class="pill ${state.subPill === "longs" ? "active" : ""}" data-sp="longs">Longs (20m+)</button>
+          <button class="pill ${state.subPill === "top" ? "active" : ""}" data-sp="top">Top Signal (9–10)</button>
+        </div>
+        <div class="cat-grid">
+          ${sortedPillars.map(([pillar, info]) => {
+            const topics = Object.entries(info.topics).sort((a, b) => b[1] - a[1]).slice(0, 12);
+            return `
+              <div class="cat-card">
+                <div class="cat-card-head" data-pillar="${pillar}">
+                  <span>${pillar}</span>
+                  <span class="cnt">${info.count}</span>
+                </div>
+                ${topics.map(([t, c]) => `
+                  <div class="topic-row" data-pillar="${pillar}" data-topic="${t}">
+                    <span>${t}</span>
+                    <span class="cnt">${c}</span>
+                  </div>`).join("")}
+              </div>`;
+          }).join("")}
+        </div>`;
+
+      main.querySelectorAll("[data-sp]").forEach(b => {
+        b.onclick = () => { state.subPill = b.dataset.sp; render(); };
+      });
+      main.querySelectorAll(".cat-card-head").forEach(el => {
+        el.onclick = () => {
+          state.view = "home";
+          state.pillarFilter = el.dataset.pillar;
+          state.topicFilter = null;
+          render();
+        };
+      });
+      main.querySelectorAll(".topic-row").forEach(el => {
+        el.onclick = () => {
+          state.view = "home";
+          state.pillarFilter = el.dataset.pillar;
+          state.topicFilter = el.dataset.topic;
+          render();
+        };
+      });
+    }
+
+    function renderVideoGrid(main) {
+      const likedSet = new Set(store.get("liked"));
+      const wlSet = new Set(store.get("watchlater"));
+      const histIds = store.get("history");
+
+      let list = [...allVideos];
+      let title = "Home";
+
+      if (state.view === "longs") { list = list.filter(v => (v.duration || 0) >= 1200); title = "Longs (20m+)"; }
+      if (state.view === "liked") { list = list.filter(v => likedSet.has(v.video_id)); title = "Liked Videos"; }
+      if (state.view === "watchlater") { list = list.filter(v => wlSet.has(v.video_id)); title = "Watch Later"; }
+      if (state.view === "history") {
+        const map = Object.fromEntries(allVideos.map(v => [v.video_id, v]));
+        list = histIds.map(id => map[id]).filter(Boolean);
+        title = "Watch History";
+      }
+      if (state.creatorFilter) { list = list.filter(v => v.channel === state.creatorFilter); title = state.creatorFilter; }
+      if (state.pillarFilter) {
+        list = list.filter(v => (v.primary_pillar || "General Electronics") === state.pillarFilter);
+        title = state.pillarFilter;
+      }
+      if (state.topicFilter) {
+        list = list.filter(v => (v.topics || []).includes(state.topicFilter));
+        title = `${state.pillarFilter} · ${state.topicFilter}`;
+      }
+      if (state.query) {
+        const q = state.query.toLowerCase();
+        list = list.filter(v => [v.title, v.channel, v.primary_pillar, v.why_watch, ...(v.topics || [])].join(" ").toLowerCase().includes(q));
+        title = `Search: "${state.query}"`;
+      }
+
+      main.innerHTML = `
+        <div class="page-header">
+          <div class="page-title">${title} <span style="font-size:0.9rem;color:var(--muted);font-weight:400;">(${list.length})</span></div>
+          ${(state.pillarFilter || state.topicFilter || state.query) ? `<button class="pill" id="backCats">← Back to Categories</button>` : ""}
+        </div>
+        ${list.length ? `<div class="vid-grid">${list.map(v => `
+          <div class="card" data-id="${v.video_id}">
+            <div class="thumb-wrap">
+              <img src="${v.thumbnail_url}" alt="" loading="lazy" />
+              ${v.signal_score ? `<div class="badge-sig">${v.signal_score}/10</div>` : ""}
+              ${v.duration ? `<div class="badge-dur">${fmtDur(v.duration)}</div>` : ""}
+            </div>
+            <div class="card-body">
+              <div class="card-title">${v.title}</div>
+              <div class="card-meta">${v.channel || ""}${v.view_count ? " · " + fmtViews(v.view_count) : ""}</div>
+              <div class="card-actions">
+                <button class="chip-btn ${likedSet.has(v.video_id) ? "on" : ""}" data-like="${v.video_id}">👍 ${likedSet.has(v.video_id) ? "Liked" : "Like"}</button>
+                <button class="chip-btn ${wlSet.has(v.video_id) ? "on" : ""}" data-wl="${v.video_id}">⏱️ ${wlSet.has(v.video_id) ? "Saved" : "Later"}</button>
+                ${v.primary_pillar ? `<span class="pillar-label">${v.primary_pillar.split(" ")[0]}</span>` : ""}
+              </div>
+            </div>
+          </div>`).join("")}</div>` : `<div class="empty">No videos found here yet.</div>`}`;
+
+      const back = document.getElementById("backCats");
+      if (back) back.onclick = () => {
+        state.view = "categories"; state.pillarFilter = null; state.topicFilter = null; state.query = "";
+        document.getElementById("searchInput").value = "";
+        render();
+      };
+
+      main.querySelectorAll("[data-like]").forEach(b => b.onclick = (e) => {
+        e.stopPropagation(); store.toggle("liked", b.dataset.like); render();
+      });
+      main.querySelectorAll("[data-wl]").forEach(b => b.onclick = (e) => {
+        e.stopPropagation(); store.toggle("watchlater", b.dataset.wl); render();
+      });
+      main.querySelectorAll(".card").forEach(c => c.onclick = () => openModal(allVideos.find(v => v.video_id === c.dataset.id)));
     }
 
     function openModal(v) {
       if (!v) return;
+      store.addHistory(v.video_id);
+      renderSidebar();
       document.getElementById("mTitle").textContent = v.title;
-      document.getElementById("mSub").textContent = [v.channel, fmtViews(v.view_count), fmtDuration(v.duration), v.difficulty].filter(Boolean).join(" · ");
+      document.getElementById("mSub").textContent = [v.channel, fmtViews(v.view_count), fmtDur(v.duration), v.difficulty].filter(Boolean).join(" · ");
       document.getElementById("mFrame").src = `https://www.youtube.com/embed/${v.video_id}?autoplay=1`;
-      const takeaway = v.why_watch || v.why_recommended || "Curated high-signal hardware engineering video.";
-      document.getElementById("mWhy").textContent = "What you'll learn: " + takeaway;
-      document.getElementById("mTags").innerHTML = [v.primary_pillar, ...(v.topics || [])].filter(Boolean)
-        .map((t, i) => `<span class="tag ${i === 0 ? "pillar" : ""}">${t}</span>`).join("");
+      document.getElementById("mWhy").textContent = "What you'll learn: " + (v.why_watch || v.why_recommended || "Curated hardware engineering video.");
+      document.getElementById("mTags").innerHTML = [v.primary_pillar, ...(v.topics || [])].filter(Boolean).map(t => `<span class="tag">${t}</span>`).join("");
       document.getElementById("mLink").href = v.url;
       document.getElementById("modalBg").classList.add("open");
     }
@@ -301,15 +485,42 @@
       document.getElementById("modalBg").classList.remove("open");
       document.getElementById("mFrame").src = "";
     }
+
+    function render() {
+      renderSidebar();
+      const main = document.getElementById("main");
+      if (state.view === "categories" && !state.query) renderCategoriesView(main);
+      else renderVideoGrid(main);
+    }
+
+    document.getElementById("menuBtn").onclick = () => {
+      if (window.innerWidth <= 780) document.body.classList.toggle("sidebar-open");
+      else document.body.classList.toggle("sidebar-collapsed");
+    };
+    document.getElementById("logoBtn").onclick = () => {
+      state.view = "categories"; state.pillarFilter = null; state.topicFilter = null; state.creatorFilter = null; state.query = "";
+      document.getElementById("searchInput").value = "";
+      render();
+    };
+    const doSearch = () => {
+      state.query = document.getElementById("searchInput").value.trim();
+      if (state.query) state.view = "home";
+      render();
+    };
+    document.getElementById("searchBtn").onclick = doSearch;
+    document.getElementById("searchInput").addEventListener("keydown", e => { if (e.key === "Enter") doSearch(); });
     document.getElementById("closeModal").onclick = closeModal;
-    document.getElementById("modalBg").onclick = (e) => { if (e.target.id === "modalBg") closeModal(); };
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
-    ["search", "creatorFilter", "sortBy"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    document.getElementById("modalBg").onclick = e => { if (e.target.id === "modalBg") closeModal(); };
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
 
     fetch("videos.json?v=" + Date.now())
       .then(r => r.json())
-      .then(data => { allVideos = data; buildFilters(); render(); })
-      .catch(() => { document.getElementById("empty").style.display = "block"; });
+      .then(data => {
+        allVideos = data;
+        document.getElementById("vaultCount").textContent = `${data.length} videos`;
+        render();
+      })
+      .catch(() => { document.getElementById("main").innerHTML = `<div class="empty">Could not load videos.json.</div>`; });
   </script>
 </body>
 </html>
