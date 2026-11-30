@@ -6,14 +6,13 @@
   <title>BenchTube — Hardware Engineering Video Vault</title>
   <style>
     :root {
-      --bg: #0f1115;
-      --surface: #181c23;
-      --surface-hover: #212731;
-      --border: #2a313d;
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
       --text: #e6edf3;
       --muted: #8b949e;
       --accent: #3fb950;
-      --accent-dim: rgba(63, 185, 80, 0.15);
+      --accent-dim: rgba(63, 185, 80, 0.14);
       --blue: #58a6ff;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -24,392 +23,293 @@
       line-height: 1.5;
     }
     header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(15, 17, 21, 0.92);
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(13, 17, 23, 0.94);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      padding: 14px 24px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      align-items: center;
-      justify-content: space-between;
+      padding: 14px 20px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.2rem; }
-    .brand span { color: var(--accent); }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-    input[type="search"], select {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
-      font-size: 0.9rem;
-      outline: none;
+    .header-inner {
+      max-width: 1320px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
     }
-    input[type="search"] { width: 240px; }
-    input[type="search"]:focus, select:focus { border-color: var(--accent); }
+    .logo { font-size: 1.25rem; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+    .logo span { color: var(--accent); }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; flex: 1; justify-content: flex-end; }
+    input, select {
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 12px; font-size: 0.9rem; outline: none;
+    }
+    input { min-width: 220px; flex: 0 1 300px; }
+    input:focus, select:focus { border-color: var(--accent); }
 
     .tabs {
-      display: flex;
-      gap: 8px;
-      padding: 16px 24px 0;
-      flex-wrap: wrap;
+      max-width: 1320px; margin: 16px auto 0; padding: 0 20px;
+      display: flex; flex-wrap: wrap; gap: 8px;
     }
     .tab {
-      background: var(--surface);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 6px 14px;
-      font-size: 0.85rem;
-      cursor: pointer;
+      background: var(--surface); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 14px; font-size: 0.84rem; cursor: pointer; transition: 0.15s;
     }
-    .tab.active {
-      background: var(--accent-dim);
-      color: var(--accent);
-      border-color: var(--accent);
-      font-weight: 600;
-    }
+    .tab:hover { color: var(--text); border-color: #6e7681; }
+    .tab.active { background: var(--accent-dim); color: var(--accent); border-color: var(--accent); font-weight: 600; }
 
-    main {
-      padding: 20px 24px 48px;
-      max-width: 1400px;
-      margin: 0 auto;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 20px;
-    }
+    main { max-width: 1320px; margin: 20px auto 60px; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 18px; }
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease;
-      display: flex;
-      flex-direction: column;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      overflow: hidden; display: flex; flex-direction: column; cursor: pointer; transition: transform 0.15s, border-color 0.15s;
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .card:hover { transform: translateY(-2px); border-color: #6e7681; }
     .thumb-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; }
     .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(15, 17, 21, 0.88);
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      padding: 3px 8px;
-      border-radius: 6px;
-      font-size: 0.75rem;
-      font-weight: 600;
+    .badge-duration {
+      position: absolute; bottom: 8px; right: 8px;
+      background: rgba(0,0,0,0.85); color: #fff; font-size: 0.75rem;
+      padding: 2px 6px; border-radius: 4px; font-weight: 600;
+    }
+    .badge-score {
+      position: absolute; top: 8px; left: 8px;
+      background: rgba(13,17,23,0.88); color: var(--accent); border: 1px solid var(--accent);
+      font-size: 0.74rem; padding: 2px 8px; border-radius: 6px; font-weight: 600;
     }
     .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-    .card-title { font-size: 1rem; font-weight: 600; line-height: 1.35; }
-    .card-meta { font-size: 0.85rem; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+    .card-title { font-size: 0.98rem; font-weight: 600; line-height: 1.35; }
+    .card-meta { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 0.83rem; }
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
     .tag {
-      font-size: 0.75rem;
-      background: var(--bg);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 2px 8px;
-      border-radius: 4px;
+      font-size: 0.74rem; padding: 3px 8px; border-radius: 6px;
+      background: #21262d; color: #c9d1d9; border: 1px solid var(--border);
     }
+    .tag.pillar { color: var(--blue); border-color: rgba(88,166,255,0.35); background: rgba(88,166,255,0.08); }
     .save-btn {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      border-radius: 6px;
-      padding: 4px 8px;
-      font-size: 0.78rem;
-      cursor: pointer;
+      background: transparent; color: var(--muted); border: 1px solid var(--border);
+      border-radius: 6px; padding: 3px 8px; font-size: 0.76rem; cursor: pointer;
     }
-    .save-btn.saved { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
+    .save-btn.saved { color: #f2cc60; border-color: #f2cc60; }
 
-    /* Modal Player */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.82);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 100;
+    /* Modal */
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.82);
+      display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px;
     }
-    .modal-backdrop.open { display: flex; }
+    .modal-bg.open { display: flex; }
     .modal {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      width: 100%;
-      max-width: 1100px;
-      max-height: 90vh;
-      overflow-y: auto;
-      display: grid;
-      grid-template-columns: 1.5fr 1fr;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      width: 100%; max-width: 920px; max-height: 92vh; overflow-y: auto;
     }
-    @media (max-width: 850px) { .modal { grid-template-columns: 1fr; } }
-    .player-col { padding: 20px; border-right: 1px solid var(--border); }
-    .iframe-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; }
-    .iframe-wrap iframe { width: 100%; height: 100%; border: 0; }
-    .comments-col { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
-    .modal-header { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-top: 14px; }
+    .modal-head {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+      padding: 16px 20px; border-bottom: 1px solid var(--border);
+    }
+    .modal-head h2 { font-size: 1.1rem; }
     .close-btn {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 12px;
-      cursor: pointer;
+      background: #21262d; color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 10px; cursor: pointer; font-size: 1rem;
     }
-    .why-box {
-      background: var(--accent-dim);
-      border: 1px solid var(--accent);
-      border-radius: 8px;
-      padding: 10px 12px;
-      font-size: 0.88rem;
+    .player-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; }
+    .player-wrap iframe { width: 100%; height: 100%; border: 0; }
+    .modal-info { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .takeaway {
+      background: var(--accent-dim); border-left: 3px solid var(--accent);
+      padding: 10px 14px; border-radius: 6px; font-size: 0.92rem;
     }
-    .ts-btn {
-      background: var(--bg);
-      color: var(--blue);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 4px 10px;
-      font-size: 0.8rem;
-      cursor: pointer;
-      margin: 4px 6px 0 0;
-    }
-    .comment-card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      font-size: 0.85rem;
-    }
-    .comment-meta {
-      display: flex;
-      justify-content: space-between;
-      color: var(--muted);
-      font-size: 0.78rem;
-      margin-bottom: 6px;
-    }
-    .comment-meta a { color: var(--blue); text-decoration: none; }
+    .yt-link { color: var(--blue); text-decoration: none; font-size: 0.88rem; }
+    .yt-link:hover { text-decoration: underline; }
     .empty { text-align: center; color: var(--muted); padding: 60px 20px; }
   </style>
 </head>
 <body>
-
-<header>
-  <div class="brand">⚡ Bench<span>Tube</span></div>
-  <div class="controls">
-    <input type="search" id="searchInput" placeholder="Search titles, channels, comments..." />
-    <select id="sortSelect">
-      <option value="mentions">Sort: Most Cited</option>
-      <option value="upvotes">Sort: Most Upvoted</option>
-    </select>
-  </div>
-</header>
-
-<div class="tabs" id="tabs"></div>
-
-<main>
-  <div id="grid" class="grid"></div>
-  <div id="empty" class="empty" style="display:none;"></div>
-</main>
-
-<div class="modal-backdrop" id="modalBackdrop">
-  <div class="modal" onclick="event.stopPropagation()">
-    <div class="player-col">
-      <div class="iframe-wrap">
-        <iframe id="ytPlayer" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+  <header>
+    <div class="header-inner">
+      <div class="logo">⚡ Bench<span>Tube</span></div>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search titles, creators, topics..." />
+        <select id="creatorFilter"><option value="ALL">All Creators</option></select>
+        <select id="sortBy">
+          <option value="signal">Sort: Highest Signal</option>
+          <option value="views">Sort: Most Viewed</option>
+          <option value="short">Sort: Shortest First</option>
+          <option value="long">Sort: Longest First</option>
+        </select>
       </div>
-      <div class="modal-header">
+    </div>
+  </header>
+
+  <div class="tabs" id="pillarTabs"></div>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" style="display:none;">No videos match your filter.</div>
+  </main>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <div class="modal-head">
         <div>
-          <h2 id="modalTitle" style="font-size:1.15rem;"></h2>
-          <p id="modalChannel" style="color:var(--muted); font-size:0.9rem; margin-top:4px;"></p>
+          <h2 id="mTitle"></h2>
+          <div id="mSub" style="color:var(--muted); font-size:0.85rem; margin-top:4px;"></div>
         </div>
-        <button class="close-btn" onclick="closeModal()">✕ Close</button>
+        <button class="close-btn" id="closeModal">✕</button>
       </div>
-      <div id="modalTimestamps" style="margin-top:12px;"></div>
-    </div>
-    <div class="comments-col">
-      <div id="modalWhy"></div>
-      <h3 style="font-size:0.95rem; color:var(--muted);">Why Engineers Linked This (Reddit)</h3>
-      <div id="modalComments" style="display:flex; flex-direction:column; gap:10px;"></div>
+      <div class="player-wrap"><iframe id="mFrame" allowfullscreen allow="autoplay; encrypted-media"></iframe></div>
+      <div class="modal-info">
+        <div class="takeaway" id="mWhy"></div>
+        <div class="tags" id="mTags"></div>
+        <a class="yt-link" id="mLink" target="_blank" rel="noopener">Open directly on YouTube ↗</a>
+      </div>
     </div>
   </div>
-</div>
 
-<script>
-  let allVideos = [];
-  let activeFilter = "ALL";
-  let currentVideoId = null;
-  const savedSet = new Set(JSON.parse(localStorage.getItem("benchtube_saved") || "[]"));
+  <script>
+    let allVideos = [];
+    let activePillar = "ALL";
+    const savedKey = "benchtube_saved_v2";
+    const getSaved = () => new Set(JSON.parse(localStorage.getItem(savedKey) || "[]"));
+    const setSaved = (set) => localStorage.setItem(savedKey, JSON.stringify([...set]));
 
-  function escapeHtml(str) {
-    return (str || "").replace(/[&<>"']/g, m => ({
-      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-    }[m]));
-  }
-
-  function formatTime(sec) {
-    const m = Math.floor(sec / 60);
-    const s = sec % 60;
-    return `${m}:${String(s).padStart(2, "0")}`;
-  }
-
-  function toggleSave(e, videoId) {
-    e.stopPropagation();
-    if (savedSet.has(videoId)) savedSet.delete(videoId);
-    else savedSet.add(videoId);
-    localStorage.setItem("benchtube_saved", JSON.stringify([...savedSet]));
-    render();
-  }
-
-  function buildTabs() {
-    const subs = new Set();
-    allVideos.forEach(v => (v.subreddits || []).forEach(s => subs.add(s)));
-    const tabsEl = document.getElementById("tabs");
-    const items = ["ALL", ...[...subs].sort(), "SAVED"];
-    tabsEl.innerHTML = items.map(item => {
-      const label = item === "ALL" ? `All (${allVideos.length})`
-        : item === "SAVED" ? `Watch Later (${savedSet.size})`
-        : `r/${item}`;
-      return `<button class="tab ${activeFilter === item ? "active" : ""}" onclick="setFilter('${item}')">${label}</button>`;
-    }).join("");
-  }
-
-  function setFilter(f) {
-    activeFilter = f;
-    render();
-  }
-
-  function render() {
-    buildTabs();
-    const query = document.getElementById("searchInput").value.toLowerCase().trim();
-    const sortBy = document.getElementById("sortSelect").value;
-
-    let list = allVideos.filter(v => {
-      if (activeFilter === "SAVED" && !savedSet.has(v.video_id)) return false;
-      if (activeFilter !== "ALL" && activeFilter !== "SAVED" && !(v.subreddits || []).includes(activeFilter)) return false;
-      if (!query) return true;
-      const haystack = [
-        v.title, v.channel, v.primary_pillar,
-        ...(v.topics || []),
-        ...(v.comments || []).map(c => c.body)
-      ].join(" ").toLowerCase();
-      return haystack.includes(query);
-    });
-
-    list.sort((a, b) => sortBy === "upvotes"
-      ? (b.total_comment_upvotes || 0) - (a.total_comment_upvotes || 0)
-      : (b.mentions_count || 0) - (a.mentions_count || 0) || (b.total_comment_upvotes || 0) - (a.total_comment_upvotes || 0)
-    );
-
-    const grid = document.getElementById("grid");
-    const empty = document.getElementById("empty");
-
-    if (!list.length) {
-      grid.innerHTML = "";
-      empty.style.display = "block";
-      empty.textContent = "No videos match your current filter.";
-      return;
+    function fmtDuration(sec) {
+      if (!sec) return "";
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      const pad = (n) => String(n).padStart(2, "0");
+      return h ? `${h}:${pad(m)}:${pad(s)}` : `${m}:${pad(s)}`;
+    }
+    function fmtViews(n) {
+      if (!n) return "";
+      if (n >= 1e6) return (n / 1e6).toFixed(1) + "M views";
+      if (n >= 1e3) return Math.round(n / 1e3) + "K views";
+      return n + " views";
     }
 
-    empty.style.display = "none";
-    grid.innerHTML = list.map(v => {
-      const isSaved = savedSet.has(v.video_id);
-      const tags = [
-        ...(v.primary_pillar ? [v.primary_pillar] : []),
-        ...(v.subreddits || []).map(s => `r/${s}`)
-      ];
-      return `
-        <div class="card" onclick="openModal('${v.video_id}')">
-          <div class="thumb-wrap">
-            <img src="${escapeHtml(v.thumbnail_url)}" alt="${escapeHtml(v.title)}" loading="lazy" />
-            <div class="badge">Cited ${v.mentions_count}x · ▲ ${v.total_comment_upvotes}</div>
-          </div>
-          <div class="card-body">
-            <div class="card-title">${escapeHtml(v.title)}</div>
-            <div class="card-meta">
-              <span>${escapeHtml(v.channel)}</span>
-              <button class="save-btn ${isSaved ? "saved" : ""}" onclick="toggleSave(event, '${v.video_id}')">
-                ${isSaved ? "★ Saved" : "☆ Save"}
-              </button>
+    function buildFilters() {
+      const saved = getSaved();
+      const counts = {};
+      const creators = new Set();
+      allVideos.forEach(v => {
+        const p = v.primary_pillar || "Uncategorized";
+        counts[p] = (counts[p] || 0) + 1;
+        if (v.channel) creators.add(v.channel);
+      });
+
+      const tabsEl = document.getElementById("pillarTabs");
+      const pillars = ["ALL", ...Object.keys(counts).sort(), "SAVED"];
+      tabsEl.innerHTML = pillars.map(p => {
+        const label = p === "ALL" ? `All (${allVideos.length})`
+          : p === "SAVED" ? `Watch Later (${saved.size})`
+          : `${p} (${counts[p]})`;
+        return `<button class="tab ${activePillar === p ? "active" : ""}" data-pillar="${p}">${label}</button>`;
+      }).join("");
+
+      tabsEl.querySelectorAll(".tab").forEach(btn => {
+        btn.onclick = () => { activePillar = btn.dataset.pillar; buildFilters(); render(); };
+      });
+
+      const creatorSel = document.getElementById("creatorFilter");
+      const currentCreator = creatorSel.value;
+      creatorSel.innerHTML = `<option value="ALL">All Creators (${creators.size})</option>` +
+        [...creators].sort((a, b) => a.localeCompare(b)).map(c => `<option value="${c}">${c}</option>`).join("");
+      if ([...creators].includes(currentCreator)) creatorSel.value = currentCreator;
+    }
+
+    function render() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const creator = document.getElementById("creatorFilter").value;
+      const sort = document.getElementById("sortBy").value;
+      const saved = getSaved();
+
+      let list = allVideos.filter(v => {
+        if (activePillar === "SAVED" && !saved.has(v.video_id)) return false;
+        if (activePillar !== "ALL" && activePillar !== "SAVED" && (v.primary_pillar || "Uncategorized") !== activePillar) return false;
+        if (creator !== "ALL" && v.channel !== creator) return false;
+        if (q) {
+          const hay = [v.title, v.channel, v.primary_pillar, v.why_watch, v.why_recommended, ...(v.topics || [])].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (sort === "views") return (b.view_count || 0) - (a.view_count || 0);
+        if (sort === "short") return (a.duration || 999999) - (b.duration || 999999);
+        if (sort === "long") return (b.duration || 0) - (a.duration || 0);
+        return (b.signal_score || 0) - (a.signal_score || 0) || (b.view_count || 0) - (a.view_count || 0);
+      });
+
+      const grid = document.getElementById("grid");
+      document.getElementById("empty").style.display = list.length ? "none" : "block";
+
+      grid.innerHTML = list.map(v => {
+        const isSaved = saved.has(v.video_id);
+        const dur = fmtDuration(v.duration);
+        const views = fmtViews(v.view_count);
+        return `
+          <div class="card" data-id="${v.video_id}">
+            <div class="thumb-wrap">
+              <img src="${v.thumbnail_url}" alt="" loading="lazy" />
+              ${v.signal_score ? `<div class="badge-score">Signal ${v.signal_score}/10</div>` : ""}
+              ${dur ? `<div class="badge-duration">${dur}</div>` : ""}
             </div>
-            <div class="tags">${tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join("")}</div>
-          </div>
-        </div>
-      `;
-    }).join("");
-  }
+            <div class="card-body">
+              <div class="card-title">${v.title}</div>
+              <div class="card-meta">
+                <span>${v.channel || ""}${views ? " · " + views : ""}</span>
+                <button class="save-btn ${isSaved ? "saved" : ""}" data-save="${v.video_id}">${isSaved ? "★ Saved" : "☆ Save"}</button>
+              </div>
+              <div class="tags">
+                ${v.primary_pillar ? `<span class="tag pillar">${v.primary_pillar}</span>` : ""}
+                ${v.difficulty ? `<span class="tag">${v.difficulty}</span>` : ""}
+              </div>
+            </div>
+          </div>`;
+      }).join("");
 
-  function loadPlayer(videoId, startSec = 0) {
-    const startParam = startSec > 0 ? `&start=${startSec}` : "";
-    document.getElementById("ytPlayer").src = `https://www.youtube.com/embed/${videoId}?autoplay=1${startParam}`;
-  }
+      grid.querySelectorAll(".save-btn").forEach(btn => {
+        btn.onclick = (e) => {
+          e.stopPropagation();
+          const s = getSaved();
+          const id = btn.dataset.save;
+          s.has(id) ? s.delete(id) : s.add(id);
+          setSaved(s);
+          buildFilters();
+          render();
+        };
+      });
 
-  function openModal(videoId) {
-    const v = allVideos.find(x => x.video_id === videoId);
-    if (!v) return;
-    currentVideoId = videoId;
-    const firstTs = (v.timestamps && v.timestamps.length) ? v.timestamps[0].seconds : 0;
-    loadPlayer(videoId, firstTs);
-
-    document.getElementById("modalTitle").textContent = v.title;
-    document.getElementById("modalChannel").textContent = `${v.channel} · Cited in ${v.mentions_count} comment(s)`;
-
-    const tsEl = document.getElementById("modalTimestamps");
-    if (v.timestamps && v.timestamps.length) {
-      tsEl.innerHTML = `<div style="font-size:0.82rem; color:var(--muted); margin-bottom:4px;">Jump to recommended timestamps:</div>` +
-        v.timestamps.map(t => `<button class="ts-btn" onclick="loadPlayer('${videoId}', ${t.seconds})">▶ ${formatTime(t.seconds)}</button>`).join("");
-    } else {
-      tsEl.innerHTML = "";
+      grid.querySelectorAll(".card").forEach(card => {
+        card.onclick = () => openModal(allVideos.find(v => v.video_id === card.dataset.id));
+      });
     }
 
-    const whyEl = document.getElementById("modalWhy");
-    whyEl.innerHTML = v.why_recommended
-      ? `<div class="why-box"><strong>Engineer Summary:</strong> ${escapeHtml(v.why_recommended)}</div>`
-      : "";
+    function openModal(v) {
+      if (!v) return;
+      document.getElementById("mTitle").textContent = v.title;
+      document.getElementById("mSub").textContent = [v.channel, fmtViews(v.view_count), fmtDuration(v.duration), v.difficulty].filter(Boolean).join(" · ");
+      document.getElementById("mFrame").src = `https://www.youtube.com/embed/${v.video_id}?autoplay=1`;
+      const takeaway = v.why_watch || v.why_recommended || "Curated high-signal hardware engineering video.";
+      document.getElementById("mWhy").textContent = "What you'll learn: " + takeaway;
+      document.getElementById("mTags").innerHTML = [v.primary_pillar, ...(v.topics || [])].filter(Boolean)
+        .map((t, i) => `<span class="tag ${i === 0 ? "pillar" : ""}">${t}</span>`).join("");
+      document.getElementById("mLink").href = v.url;
+      document.getElementById("modalBg").classList.add("open");
+    }
 
-    document.getElementById("modalComments").innerHTML = (v.comments || []).map(c => `
-      <div class="comment-card">
-        <div class="comment-meta">
-          <span>r/${escapeHtml(c.subreddit)} · ▲ ${c.score}</span>
-          ${c.permalink ? `<a href="${escapeHtml(c.permalink)}" target="_blank" rel="noopener">View thread ↗</a>` : ""}
-        </div>
-        <div>${escapeHtml(c.body)}</div>
-      </div>
-    `).join("");
+    function closeModal() {
+      document.getElementById("modalBg").classList.remove("open");
+      document.getElementById("mFrame").src = "";
+    }
+    document.getElementById("closeModal").onclick = closeModal;
+    document.getElementById("modalBg").onclick = (e) => { if (e.target.id === "modalBg") closeModal(); };
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+    ["search", "creatorFilter", "sortBy"].forEach(id => document.getElementById(id).addEventListener("input", render));
 
-    document.getElementById("modalBackdrop").classList.add("open");
-  }
-
-  function closeModal() {
-    document.getElementById("modalBackdrop").classList.remove("open");
-    document.getElementById("ytPlayer").src = "";
-  }
-
-  document.getElementById("modalBackdrop").addEventListener("click", closeModal);
-  document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
-  document.getElementById("searchInput").addEventListener("input", render);
-  document.getElementById("sortSelect").addEventListener("change", render);
-
-  fetch("videos.json")
-    .then(r => { if (!r.ok) throw new Error("Could not load videos.json"); return r.json(); })
-    .then(data => { allVideos = data; render(); })
-    .catch(() => {
-      document.getElementById("empty").style.display = "block";
-      document.getElementById("empty").innerHTML =
-        "Could not load <code>videos.json</code>.<br>Make sure you open this page via <code>http://localhost:8000</code> using Python's local server.";
-    });
-</script>
+    fetch("videos.json?v=" + Date.now())
+      .then(r => r.json())
+      .then(data => { allVideos = data; buildFilters(); render(); })
+      .catch(() => { document.getElementById("empty").style.display = "block"; });
+  </script>
 </body>
 </html>
