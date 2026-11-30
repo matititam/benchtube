@@ -99,6 +99,26 @@
     "signal_score": 10
   },
   {
+    "video_id": "9B66SqaYCZs",
+    "url": "https://www.youtube.com/watch?v=9B66SqaYCZs",
+    "title": "Must Know This to Understand High Speed PCB Layout Simulation | S-Parameters Explained, Eric Bogatin",
+    "channel": "Robert Feranec",
+    "duration": 2174,
+    "view_count": 20584,
+    "thumbnail_url": "https://i.ytimg.com/vi/9B66SqaYCZs/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "S-Parameters",
+      "High Speed PCB Layout",
+      "Signal Integrity Simulation",
+      "Frequency Domain Analysis"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Eric Bogatin explains the fundamentals of S-parameters and how to apply frequency domain simulation to high-speed PCB layouts.",
+    "is_filler": false,
+    "signal_score": 10
+  },
+  {
     "video_id": "yxU_Kw2de08",
     "url": "https://www.youtube.com/watch?v=yxU_Kw2de08",
     "title": "ESP32 + PCB Antenna Hardware Design Tutorial - Phil's Lab #90",
@@ -813,6 +833,244 @@
     ],
     "difficulty": "Senior",
     "why_watch": "Learn how to architect and route a complex high-speed USB-to-Ethernet adapter board following rigorous signal integrity and layout practices.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "pXSK9KlNsW4",
+    "url": "https://www.youtube.com/watch?v=pXSK9KlNsW4",
+    "title": "Do Differential Pairs Need Ground? Are you sure? | Explained by Eric Bogatin",
+    "channel": "Robert Feranec",
+    "duration": 2521,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/pXSK9KlNsW4/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Differential Pairs",
+      "Return Current Paths",
+      "Reference Planes"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Eric Bogatin explains the fundamental return current mechanisms in differential pairs and why continuous reference planes remain critical.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "OqN7xNn92pc",
+    "url": "https://www.youtube.com/watch?v=OqN7xNn92pc",
+    "title": "CAN Bus is Simple and Actually Really Cool | Explained by Ken Tindell",
+    "channel": "Robert Feranec",
+    "duration": 4692,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/OqN7xNn92pc/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "CAN Bus Protocol",
+      "Bus Arbitration",
+      "Automotive Networking",
+      "Signal Timing"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Ken Tindell provides a deep dive into the mechanics and engineering brilliance behind the CAN bus protocol, making it essential for robust automotive and industrial networking.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "HF-H4iuyBnc",
+    "url": "https://www.youtube.com/watch?v=HF-H4iuyBnc",
+    "title": "Parallel Termination Basics - Phil's Lab #119",
+    "channel": "Phil's Lab",
+    "duration": 1335,
+    "view_count": 37000,
+    "thumbnail_url": "https://i.ytimg.com/vi/HF-H4iuyBnc/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Parallel Termination",
+      "Transmission Lines",
+      "Signal Reflection Mitigation",
+      "Source and Load Matching"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn the theoretical foundations and practical implementation of parallel termination techniques to minimize signal reflections and maintain signal integrity in high-speed PCB designs.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "cmS0J4ZFhv4",
+    "url": "https://www.youtube.com/watch?v=cmS0J4ZFhv4",
+    "title": "FPGA/SoC Board Bring-Up - QSPI (Zynq Part 3) - Phil's Lab #98",
+    "channel": "Phil's Lab",
+    "duration": 809,
+    "view_count": 35000,
+    "thumbnail_url": "https://i.ytimg.com/vi/cmS0J4ZFhv4/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "FPGA Board Bring-Up",
+      "QSPI Flash Configuration",
+      "Zynq SoC Hardware Design"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Watch this video to learn practical hardware bring-up techniques and QSPI configuration for complex Zynq SoC designs.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "-DdkEBtA5vk",
+    "url": "https://www.youtube.com/watch?v=-DdkEBtA5vk",
+    "title": "PCB Power Distribution Networks (PDN) Basics & Measurements - Phil's Lab #161",
+    "channel": "Phil's Lab",
+    "duration": 2623,
+    "view_count": 33000,
+    "thumbnail_url": "https://i.ytimg.com/vi/-DdkEBtA5vk/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Power Distribution Network (PDN)",
+      "Impedance Profiling",
+      "Decoupling Capacitors",
+      "Network Analyzer Measurements"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Phil walks through the fundamental theory and practical measurement techniques for analyzing Power Distribution Network (PDN) impedance to ensure stable power delivery.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "nYvZ791-VZM",
+    "url": "https://www.youtube.com/watch?v=nYvZ791-VZM",
+    "title": "Series Termination Basics - Phil's Lab #121",
+    "channel": "Phil's Lab",
+    "duration": 1355,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/nYvZ791-VZM/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Series Termination",
+      "Transmission Lines",
+      "Signal Integrity",
+      "Reflection Mitigation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This tutorial explains the theory and practical application of series termination for controlling reflections on high-speed transmission lines.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "hOamoJ15hmA",
+    "url": "https://www.youtube.com/watch?v=hOamoJ15hmA",
+    "title": "QFN PCB Design Tips & Tricks - Phil's Lab #144",
+    "channel": "Phil's Lab",
+    "duration": 2233,
+    "view_count": 30000,
+    "thumbnail_url": "https://i.ytimg.com/vi/hOamoJ15hmA/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "QFN footprint design",
+      "Thermal pad and via stitching",
+      "Solder paste stencil apertures",
+      "Routing and fanout strategies"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Master best practices for QFN footprint creation, thermal management, and reliable PCB assembly routing.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "b6WIETPXQJc",
+    "url": "https://www.youtube.com/watch?v=b6WIETPXQJc",
+    "title": "STM32 USB 2.0 High-Speed Tutorial (ULPI + MSC + SDRAM) - Phil's Lab #167",
+    "channel": "Phil's Lab",
+    "duration": 2125,
+    "view_count": 27000,
+    "thumbnail_url": "https://i.ytimg.com/vi/b6WIETPXQJc/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "STM32 High-Speed USB 2.0",
+      "ULPI Interface",
+      "External SDRAM Integration",
+      "Mass Storage Class (MSC)"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Learn how to implement a high-speed USB interface on an STM32 microcontroller utilizing a ULPI PHY and external SDRAM.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "XCCTX0fhcBs",
+    "url": "https://www.youtube.com/watch?v=XCCTX0fhcBs",
+    "title": "FPGA/SoC SD Card + PetaLinux (Zynq Part 6)  - Phil's Lab #135",
+    "channel": "Phil's Lab",
+    "duration": 1605,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/XCCTX0fhcBs/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "FPGA and SoC Design",
+      "Zynq Architecture",
+      "SD Card Interface",
+      "PetaLinux Integration"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "This tutorial provides a comprehensive guide on integrating an SD card interface and deploying PetaLinux on a Zynq SoC platform.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "sKOUOU-hVEs",
+    "url": "https://www.youtube.com/watch?v=sKOUOU-hVEs",
+    "title": "What does an eye diagram show? Here is how you recognize problems - reflections, crosstalk and loss",
+    "channel": "Robert Feranec",
+    "duration": 3974,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/sKOUOU-hVEs/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Eye Diagrams",
+      "Signal Reflections",
+      "Crosstalk",
+      "Channel Loss"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to interpret eye diagrams to quickly diagnose high-speed signal integrity issues like reflections, crosstalk, and loss.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "2UKfWowTvOs",
+    "url": "https://www.youtube.com/watch?v=2UKfWowTvOs",
+    "title": "Do You Know How Signal Travels Through a VIA? Are You Sure? | Explained by Eric Bogatin",
+    "channel": "Robert Feranec",
+    "duration": 1007,
+    "view_count": 21921,
+    "thumbnail_url": "https://i.ytimg.com/vi/2UKfWowTvOs/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Via propagation",
+      "Electromagnetic fields",
+      "Return currents",
+      "High-speed interconnects"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Eric Bogatin explains the physics of how signals and electromagnetic fields actually navigate through a printed circuit board via, challenging common misconceptions about return paths and discontinuity.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "xjQBpsu9Tzc",
+    "url": "https://www.youtube.com/watch?v=xjQBpsu9Tzc",
+    "title": "Real-Time Impulse Response Simulation in Software (STM32 DSP) - Phil's Lab #126",
+    "channel": "Phil's Lab",
+    "duration": 1366,
+    "view_count": 19000,
+    "thumbnail_url": "https://i.ytimg.com/vi/xjQBpsu9Tzc/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "STM32 DSP",
+      "Real-Time Impulse Response",
+      "Digital Signal Processing",
+      "Firmware Implementation"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Learn how to implement real-time impulse response simulations and digital signal processing on STM32 microcontrollers using advanced firmware techniques.",
     "is_filler": false,
     "signal_score": 9
   },
@@ -1862,6 +2120,162 @@
     "signal_score": 8
   },
   {
+    "video_id": "kOEw6A8CovE",
+    "url": "https://www.youtube.com/watch?v=kOEw6A8CovE",
+    "title": "#349: Club Presentation: Smith Charts - the NanoVNA and your antenna - matching network design",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 3289,
+    "view_count": 43000,
+    "thumbnail_url": "https://i.ytimg.com/vi/kOEw6A8CovE/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Smith Charts",
+      "NanoVNA operation",
+      "Antenna matching network design",
+      "RF impedance matching"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive presentation demonstrates how to use a NanoVNA and Smith Charts to design practical RF antenna matching networks.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "r6UHITd3AWU",
+    "url": "https://www.youtube.com/watch?v=r6UHITd3AWU",
+    "title": "#325: Use NanoVNA and Smith Chart to show effect of adding transmission line length",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 501,
+    "view_count": 42000,
+    "thumbnail_url": "https://i.ytimg.com/vi/r6UHITd3AWU/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "NanoVNA",
+      "Smith Chart",
+      "Transmission Lines"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video demonstrates practical measurement techniques using a NanoVNA and Smith Chart to visualize the exact effects of transmission line length on impedance.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "scXuW8KdYkQ",
+    "url": "https://www.youtube.com/watch?v=scXuW8KdYkQ",
+    "title": "EEVblog 1726 - REPAIR of an EV Charger (Unusual Twist!)",
+    "channel": "EEVblog",
+    "duration": 1368,
+    "view_count": 41000,
+    "thumbnail_url": "https://i.ytimg.com/vi/scXuW8KdYkQ/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "EV Charger Reverse Engineering",
+      "Switch-Mode Power Supply Repair",
+      "Component Level Troubleshooting"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to learn practical troubleshooting and reverse-engineering techniques applied to high-power electric vehicle charging hardware.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "umkD1piCNvc",
+    "url": "https://www.youtube.com/watch?v=umkD1piCNvc",
+    "title": "STM32 USB HID Custom Joystick/Gamepad - Phil's Lab #149",
+    "channel": "Phil's Lab",
+    "duration": 2156,
+    "view_count": 40000,
+    "thumbnail_url": "https://i.ytimg.com/vi/umkD1piCNvc/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "STM32 Microcontrollers",
+      "USB HID Protocol",
+      "Custom Joystick Design",
+      "Firmware and Hardware Integration"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to design and implement a custom USB HID gamepad using an STM32 microcontroller and associated hardware.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "PfGJDiz7-TQ",
+    "url": "https://www.youtube.com/watch?v=PfGJDiz7-TQ",
+    "title": "How To Get Your PCB Manufactured & Assembled - Phil's Lab #94",
+    "channel": "Phil's Lab",
+    "duration": 2102,
+    "view_count": 40000,
+    "thumbnail_url": "https://i.ytimg.com/vi/PfGJDiz7-TQ/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Manufacturing Prep",
+      "Gerber and ODB++ Export",
+      "PCB Assembly and BOM Management"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video walks through the complete workflow of preparing design files and documentation for professional PCB fabrication and assembly.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "ysORoOeIzHY",
+    "url": "https://www.youtube.com/watch?v=ysORoOeIzHY",
+    "title": "How To Write A Driver (Audio CODEC & I2C) - Phil's Lab #142",
+    "channel": "Phil's Lab",
+    "duration": 1831,
+    "view_count": 39000,
+    "thumbnail_url": "https://i.ytimg.com/vi/ysORoOeIzHY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Audio CODEC Integration",
+      "I2C Protocol Implementation",
+      "Embedded Driver Development"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to write a custom embedded driver from scratch for an audio CODEC interfacing via I2C.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "nV8RkhaKKb4",
+    "url": "https://www.youtube.com/watch?v=nV8RkhaKKb4",
+    "title": "Making Enclosure Panels Using PCBs - Phil's Lab #102",
+    "channel": "Phil's Lab",
+    "duration": 1574,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/nV8RkhaKKb4/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Enclosure Design",
+      "Front Panel Design",
+      "PCB Fabrication",
+      "Mechanical Integration"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to leverage standard PCB manufacturing processes and materials to design custom, professional front panels and enclosures directly within Altium Designer.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "2IbWvq7Abv4",
+    "url": "https://www.youtube.com/watch?v=2IbWvq7Abv4",
+    "title": "#327: Bipolar Transistor Current Mirror output impedance, Early Effect, Wilson Current Mirror",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 516,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/2IbWvq7Abv4/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Bipolar Transistor Current Mirror",
+      "Output Impedance",
+      "Early Effect",
+      "Wilson Current Mirror"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a rigorous mathematical and conceptual analysis of BJT current mirror output impedance, the impact of the Early effect, and the improved performance of the Wilson current mirror configuration.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
     "video_id": "f9bXY4pD8xw",
     "url": "https://www.youtube.com/watch?v=f9bXY4pD8xw",
     "title": "STM32 + Segger Real-Time Transfer (RTT) Debugging Basics - Phil's Lab #177",
@@ -1882,6 +2296,45 @@
     "signal_score": 8
   },
   {
+    "video_id": "UpFd6ubqTLI",
+    "url": "https://www.youtube.com/watch?v=UpFd6ubqTLI",
+    "title": "Everything Important About OP AMP (Operational amplifier)",
+    "channel": "Robert Feranec",
+    "duration": 6839,
+    "view_count": 35000,
+    "thumbnail_url": "https://i.ytimg.com/vi/UpFd6ubqTLI/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Operational Amplifiers",
+      "Analog Circuit Design",
+      "Op-Amp Characteristics",
+      "Practical Application"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This comprehensive overview covers the fundamental theory and practical applications of operational amplifiers, essential for analog circuit design.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "N2novzfmVQ0",
+    "url": "https://www.youtube.com/watch?v=N2novzfmVQ0",
+    "title": "#396: Demystifying Oscilloscope Triggering - what it does and how to use it",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 962,
+    "view_count": 35000,
+    "thumbnail_url": "https://i.ytimg.com/vi/N2novzfmVQ0/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Oscilloscope triggering mechanisms",
+      "Edge and level triggering",
+      "Capturing transient signals"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This video demystifies oscilloscope triggering modes and settings, which is essential for capturing stable and repeatable waveforms during debugging.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
     "video_id": "m0mgRtaV0Gg",
     "url": "https://www.youtube.com/watch?v=m0mgRtaV0Gg",
     "title": "KiCad 9 Complete: Design PCBs Like a Pro",
@@ -1898,6 +2351,629 @@
     ],
     "difficulty": "Beginner",
     "why_watch": "This comprehensive tutorial walks through the complete workflow of designing professional printed circuit boards using KiCad 9.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "rnvEA7SOaSA",
+    "url": "https://www.youtube.com/watch?v=rnvEA7SOaSA",
+    "title": "DSP Overdrive (Asymmetrical Clipping) in Software (STM32) - Phil's Lab #153",
+    "channel": "Phil's Lab",
+    "duration": 1446,
+    "view_count": 33000,
+    "thumbnail_url": "https://i.ytimg.com/vi/rnvEA7SOaSA/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Digital Signal Processing",
+      "STM32 Microcontrollers",
+      "Audio Effects Algorithms",
+      "Nonlinear Systems"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to implement real-time asymmetrical clipping and overdrive algorithms on an STM32 microcontroller using embedded DSP techniques.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "I_MNw4EWer0",
+    "url": "https://www.youtube.com/watch?v=I_MNw4EWer0",
+    "title": "Are you the right person to design complex electronic boards?",
+    "channel": "Robert Feranec",
+    "duration": 7192,
+    "view_count": 33000,
+    "thumbnail_url": "https://i.ytimg.com/vi/I_MNw4EWer0/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Board Design Workflow",
+      "Engineering Management",
+      "Complex PCB Architecture"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Robert Feranec discusses the responsibilities, skills, and decision-making processes required to successfully architect and manage complex electronic board designs.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "KBq0sblnHWs",
+    "url": "https://www.youtube.com/watch?v=KBq0sblnHWs",
+    "title": "#345: Generating AM and DSB-SC with a Double-Balanced Diode Ring Mixer / Modulator",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 561,
+    "view_count": 33000,
+    "thumbnail_url": "https://i.ytimg.com/vi/KBq0sblnHWs/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Diode Ring Mixer",
+      "Amplitude Modulation (AM)",
+      "DSB-SC Modulation",
+      "RF Circuit Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video demonstrates the practical operation of a double-balanced diode ring mixer for generating AM and DSB-SC modulation.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "g4m91gv-4oQ",
+    "url": "https://www.youtube.com/watch?v=g4m91gv-4oQ",
+    "title": "PCB Design Final Touches (Tips & Checklist) - Phil's Lab #131",
+    "channel": "Phil's Lab",
+    "duration": 2297,
+    "view_count": 32000,
+    "thumbnail_url": "https://i.ytimg.com/vi/g4m91gv-4oQ/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Design Checklist",
+      "Design Rule Checking",
+      "Silkscreen and Fabrication Prep"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This tutorial provides a comprehensive final review checklist to ensure PCB layouts are fully prepared for error-free manufacturing and assembly.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "Aq_SOvR1Sxs",
+    "url": "https://www.youtube.com/watch?v=Aq_SOvR1Sxs",
+    "title": "Building a Digital Filter: How it works + Simulation + Example",
+    "channel": "Robert Feranec",
+    "duration": 5994,
+    "view_count": 32000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Aq_SOvR1Sxs/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Digital Filters",
+      "Signal Processing",
+      "Circuit Simulation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a comprehensive overview of how digital filters work, complete with simulation and practical examples for hardware and embedded engineers.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "pdzQ-kgLbFw",
+    "url": "https://www.youtube.com/watch?v=pdzQ-kgLbFw",
+    "title": "Powering Up Your Board From a Battery? You need to know this ...",
+    "channel": "Robert Feranec",
+    "duration": 5427,
+    "view_count": 32000,
+    "thumbnail_url": "https://i.ytimg.com/vi/pdzQ-kgLbFw/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Battery Power Management",
+      "Power Distribution Networks",
+      "DC-DC Converters"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn critical design considerations for powering a PCB directly from batteries to ensure stable operation and efficiency.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "zeH3WbMWvdg",
+    "url": "https://www.youtube.com/watch?v=zeH3WbMWvdg",
+    "title": "PCB Design Rules 101 - Phil's Lab #170",
+    "channel": "Phil's Lab",
+    "duration": 2504,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/zeH3WbMWvdg/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Design Rules",
+      "PCB Fabrication Limits",
+      "Clearance and Spacing"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn how to properly define and apply PCB design rules in professional layout software to prevent manufacturing errors.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "eZnyBt2LVoc",
+    "url": "https://www.youtube.com/watch?v=eZnyBt2LVoc",
+    "title": "(Sponsored) Design Review (Buck + STM32 + Peripherals)  - Phil's Lab #81",
+    "channel": "Phil's Lab",
+    "duration": 1276,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/eZnyBt2LVoc/hqdefault.jpg",
+    "primary_pillar": "Altium Tutorials",
+    "topics": [
+      "Buck Converter Design",
+      "STM32 Microcontroller Integration",
+      "Schematic and PCB Review"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to observe a professional schematic and PCB design review of a mixed-signal board featuring an STM32 and a step-down switching regulator.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "_8YzqllIoJ4",
+    "url": "https://www.youtube.com/watch?v=_8YzqllIoJ4",
+    "title": "How Complex Motherboards Are Designed",
+    "channel": "Robert Feranec",
+    "duration": 6734,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/_8YzqllIoJ4/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Complex Motherboard Design",
+      "High-Speed PCB Routing",
+      "Multi-Layer Stackups"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to understand the real-world engineering challenges and design methodologies behind routing complex, multi-layer motherboard architectures.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "J4UUGSIP770",
+    "url": "https://www.youtube.com/watch?v=J4UUGSIP770",
+    "title": "Simple Trick to Improve EMC - Easy Filter Design for Power Supply",
+    "channel": "Robert Feranec",
+    "duration": 5874,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/J4UUGSIP770/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "Power Supply Filtering",
+      "Conducted Emissions",
+      "Common Mode Chokes",
+      "Electromagnetic Compatibility"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn practical design techniques for power supply input filters to significantly improve EMC performance and pass compliance testing.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "XJadPFYWglQ",
+    "url": "https://www.youtube.com/watch?v=XJadPFYWglQ",
+    "title": "#374: Back to Basics: JFET Current Source / Limiter circuits",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 880,
+    "view_count": 30000,
+    "thumbnail_url": "https://i.ytimg.com/vi/XJadPFYWglQ/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "JFET Characteristics",
+      "Current Source Circuits",
+      "Current Limiter Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Professor Sam Ben-Yaakov explains the fundamental operation and design principles of JFET-based current source and limiter circuits through practical circuit analysis.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "V8X1_9rDPlA",
+    "url": "https://www.youtube.com/watch?v=V8X1_9rDPlA",
+    "title": "Adaptive IIR Filters (One Euro Filter) - Phil's Lab #179",
+    "channel": "Phil's Lab",
+    "duration": 1689,
+    "view_count": 28000,
+    "thumbnail_url": "https://i.ytimg.com/vi/V8X1_9rDPlA/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Adaptive Filtering",
+      "One Euro Filter",
+      "Digital Signal Processing",
+      "Firmware Implementation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to implement the One Euro Filter in firmware to smoothly track noisy sensor data with minimal latency.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "Ao2HUjjhlmQ",
+    "url": "https://www.youtube.com/watch?v=Ao2HUjjhlmQ",
+    "title": "PCB Copper Pours 101 - Phil's Lab #176",
+    "channel": "Phil's Lab",
+    "duration": 1608,
+    "view_count": 28000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Ao2HUjjhlmQ/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Copper Pours",
+      "Thermal Relief",
+      "Plane Connectivity",
+      "PCB Design Rules"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn best practices for configuring copper pours, thermal reliefs, and plane connections in professional PCB design.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "f1jH4roZfgE",
+    "url": "https://www.youtube.com/watch?v=f1jH4roZfgE",
+    "title": "PCB Silkscreen & Solder Mask 101 - Phil's Lab #133",
+    "channel": "Phil's Lab",
+    "duration": 1713,
+    "view_count": 28000,
+    "thumbnail_url": "https://i.ytimg.com/vi/f1jH4roZfgE/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Silkscreen Design",
+      "Solder Mask Clearance",
+      "Manufacturing Constraints",
+      "PCB Documentation"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn proper PCB silkscreen and solder mask design practices to avoid manufacturing defects and ensure clear component identification.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "lLknjLemY-M",
+    "url": "https://www.youtube.com/watch?v=lLknjLemY-M",
+    "title": "PCB Crosstalk Basics (Tips & Tricks) - Phil's Lab #156",
+    "channel": "Phil's Lab",
+    "duration": 1968,
+    "view_count": 27000,
+    "thumbnail_url": "https://i.ytimg.com/vi/lLknjLemY-M/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Crosstalk",
+      "PCB Routing",
+      "Electromagnetic Interference"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn the fundamental mechanisms of PCB crosstalk and practical layout techniques to minimize noise coupling between high-speed traces.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "MqbJTj0Cw6o",
+    "url": "https://www.youtube.com/watch?v=MqbJTj0Cw6o",
+    "title": "STM32 + RGB LEDs Firmware Tutorial (TIM + DMA) - Phil's Lab #136",
+    "channel": "Phil's Lab",
+    "duration": 2109,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/MqbJTj0Cw6o/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "STM32 Microcontrollers",
+      "RGB LED Control",
+      "PWM with Timer and DMA"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to efficiently drive RGB LEDs using STM32 timers and DMA for hardware-accelerated firmware implementation.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "Lqc1jmbSxnE",
+    "url": "https://www.youtube.com/watch?v=Lqc1jmbSxnE",
+    "title": "How to choose PCB stackup?",
+    "channel": "Robert Feranec",
+    "duration": 538,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Lqc1jmbSxnE/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB stackup planning",
+      "Layer count selection",
+      "Signal reference planes"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn the foundational principles for choosing the right PCB layer stackup to ensure good signal integrity and manufacturability.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "Sf0RyRZAuqk",
+    "url": "https://www.youtube.com/watch?v=Sf0RyRZAuqk",
+    "title": "EEVblog 1751 - Oscilloscope Phase Measurement Masterclass",
+    "channel": "EEVblog",
+    "duration": 1436,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Sf0RyRZAuqk/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Oscilloscope Phase Measurement",
+      "Lissajous Patterns",
+      "Phase Shift Analysis",
+      "Time Delay Measurements"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Master practical oscilloscope techniques for measuring phase difference and time delay between signals using both direct time measurements and Lissajous figures.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "sPSJnj7gVJA",
+    "url": "https://www.youtube.com/watch?v=sPSJnj7gVJA",
+    "title": "#338: Probe Tips: Beware of capacitive loading of oscilloscope probes on your circuit operation",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 414,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/sPSJnj7gVJA/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Oscilloscope Probes",
+      "Capacitive Loading",
+      "Signal Measurement Artifacts"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand how oscilloscope probe capacitance affects circuit operation and distorts high-frequency measurements.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "TQ7w6_CgO0Q",
+    "url": "https://www.youtube.com/watch?v=TQ7w6_CgO0Q",
+    "title": "#324: How to \"calibrate\" the Simpson 260 VOM - BONUS: 50 microamp current source",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 964,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/TQ7w6_CgO0Q/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Analog Multimeter Calibration",
+      "Simpson 260 VOM",
+      "Precision Current Sources"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn practical analog test equipment calibration techniques and how to build a precision 50 microamp current source for meter maintenance.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "lDskXTR6psY",
+    "url": "https://www.youtube.com/watch?v=lDskXTR6psY",
+    "title": "STM32 Real-Time FIR Filter Implementation (CMSIS DSP) - Phil's Lab #141",
+    "channel": "Phil's Lab",
+    "duration": 1550,
+    "view_count": 25000,
+    "thumbnail_url": "https://i.ytimg.com/vi/lDskXTR6psY/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "STM32 Microcontrollers",
+      "CMSIS DSP Library",
+      "Digital Signal Processing",
+      "FIR Filter Implementation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to efficiently implement real-time finite impulse response filters on STM32 microcontrollers using the ARM CMSIS DSP library.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "yhuf2_Zu8T8",
+    "url": "https://www.youtube.com/watch?v=yhuf2_Zu8T8",
+    "title": "#412: Common Emitter Amplifier - Input and Output Impedance",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 840,
+    "view_count": 25000,
+    "thumbnail_url": "https://i.ytimg.com/vi/yhuf2_Zu8T8/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Common Emitter Amplifier",
+      "Input Impedance",
+      "Output Impedance",
+      "Analog Circuit Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Professor Sam Ben-Yaakov provides a clear, rigorous derivation and analysis of input and output impedances in a common emitter amplifier circuit.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "-D-hkFkCH7I",
+    "url": "https://www.youtube.com/watch?v=-D-hkFkCH7I",
+    "title": "#382: Measuring AM modulation depth/percentage with a digital oscilloscope",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 704,
+    "view_count": 24000,
+    "thumbnail_url": "https://i.ytimg.com/vi/-D-hkFkCH7I/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Amplitude Modulation",
+      "Oscilloscope Measurements",
+      "Signal Analysis"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to accurately measure AM modulation depth and percentage using a standard digital oscilloscope.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "miUXBXUDJDI",
+    "url": "https://www.youtube.com/watch?v=miUXBXUDJDI",
+    "title": "Recursive RMS (STM32 Implementation) - Phil's Lab #103",
+    "channel": "Phil's Lab",
+    "duration": 1271,
+    "view_count": 23000,
+    "thumbnail_url": "https://i.ytimg.com/vi/miUXBXUDJDI/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "RMS Calculation",
+      "STM32 Firmware",
+      "Digital Signal Processing",
+      "Embedded C"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to efficiently implement a recursive root mean square (RMS) algorithm on an STM32 microcontroller for real-time digital signal processing.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "2oA4X3OTz0M",
+    "url": "https://www.youtube.com/watch?v=2oA4X3OTz0M",
+    "title": "Examples of BAD Ground in PCB Layout And How to Fix It",
+    "channel": "Robert Feranec",
+    "duration": 4962,
+    "view_count": 23000,
+    "thumbnail_url": "https://i.ytimg.com/vi/2oA4X3OTz0M/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Ground Planes",
+      "Return Current Paths",
+      "PCB Layout Pitfalls",
+      "Signal Integrity"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to identify common ground routing mistakes in PCB layouts and learn practical techniques to fix split planes and disrupted return paths.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "XgsnJdY8LsY",
+    "url": "https://www.youtube.com/watch?v=XgsnJdY8LsY",
+    "title": "TinyUSB + STM32 Tutorial (USB CDC) - Phil's Lab #168",
+    "channel": "Phil's Lab",
+    "duration": 1521,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/XgsnJdY8LsY/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "TinyUSB Stack",
+      "STM32 Microcontrollers",
+      "USB CDC Implementation",
+      "Firmware and Hardware Integration"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to integrate the TinyUSB stack with an STM32 microcontroller to implement a USB CDC virtual COM port from scratch.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "bw4KxhV-d8g",
+    "url": "https://www.youtube.com/watch?v=bw4KxhV-d8g",
+    "title": "Is This The Future of Drawing Schematic And Doing PCB Layout?",
+    "channel": "Robert Feranec",
+    "duration": 6047,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/bw4KxhV-d8g/hqdefault.jpg",
+    "primary_pillar": "Altium Tutorials",
+    "topics": [
+      "Altium 365",
+      "Cloud-based PCB Design",
+      "Collaborative Engineering",
+      "Future of EDA Tools"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video explores emerging cloud-based EDA workflows and collaborative features in Altium 365 that are changing how schematic capture and PCB layout teams operate.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "WdYBL-_8-oo",
+    "url": "https://www.youtube.com/watch?v=WdYBL-_8-oo",
+    "title": "EEVblog 1753 - Designing a 2000V Isolated Oscilloscope (Cleverscope)",
+    "channel": "EEVblog",
+    "duration": 1600,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/WdYBL-_8-oo/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "High Voltage Isolation",
+      "Oscilloscope Design",
+      "Analog Frontend Architecture"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a deep dive into the engineering challenges and techniques required to design a 2000V isolated oscilloscope frontend safely and accurately.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "5lG2mUWI3rs",
+    "url": "https://www.youtube.com/watch?v=5lG2mUWI3rs",
+    "title": "EEVblog 1735 - Power Rail Probing & Oscilloscope DC Offset EXPLAINED",
+    "channel": "EEVblog",
+    "duration": 1321,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/5lG2mUWI3rs/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Power Rail Probing",
+      "Oscilloscope DC Offset",
+      "Power Integrity Measurements"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn the proper techniques for probing low-voltage power rails using oscilloscopes and utilizing DC offset features for accurate ripple measurements.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "wd6I_wrGK_k",
+    "url": "https://www.youtube.com/watch?v=wd6I_wrGK_k",
+    "title": "Delay-Based Audio FX Software Implementation (DSP with STM32) - Phil's Lab #140",
+    "channel": "Phil's Lab",
+    "duration": 1680,
+    "view_count": 21000,
+    "thumbnail_url": "https://i.ytimg.com/vi/wd6I_wrGK_k/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Digital Signal Processing (DSP)",
+      "STM32 Microcontrollers",
+      "Audio Effects Implementation",
+      "Firmware Development"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to implement delay-based audio effects firmware on an STM32 microcontroller using practical digital signal processing techniques.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "vX3l0iRxi8c",
+    "url": "https://www.youtube.com/watch?v=vX3l0iRxi8c",
+    "title": "Don't place PCB antenna into middle of your board. Here is why .... | ESP32",
+    "channel": "Robert Feranec",
+    "duration": 3124,
+    "view_count": 21000,
+    "thumbnail_url": "https://i.ytimg.com/vi/vX3l0iRxi8c/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "PCB Antenna Placement",
+      "RF Layout Guidelines",
+      "ESP32 Integration",
+      "Ground Plane Effects"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn proper PCB antenna placement and RF layout techniques to avoid range reduction and interference issues on wireless microcontrollers like the ESP32.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "MqTGJV1nx-E",
+    "url": "https://www.youtube.com/watch?v=MqTGJV1nx-E",
+    "title": "#353: Quick Tips: Using a Transistor Curve Tracer as an Octopus I/V Tracer or Huntron Tracker",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 342,
+    "view_count": 20000,
+    "thumbnail_url": "https://i.ytimg.com/vi/MqTGJV1nx-E/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Curve Tracer",
+      "Octopus I/V Tracer",
+      "Component Troubleshooting"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to repurpose a transistor curve tracer as an Octopus I/V curve tracer for rapid component debugging and troubleshooting.",
     "is_filler": false,
     "signal_score": 8
   },
@@ -3063,6 +4139,509 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Provides a comprehensive hardware teardown of the Micsig MHO14 tablet oscilloscope to examine its internal PCB design, component choices, and build quality.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "cWqeyn17Vac",
+    "url": "https://www.youtube.com/watch?v=cWqeyn17Vac",
+    "title": "#368: Overview of the Peak Atlas DCA Pro Model DCA75 Semiconductor Component Analyzer & Curve Tracer",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1030,
+    "view_count": 42000,
+    "thumbnail_url": "https://i.ytimg.com/vi/cWqeyn17Vac/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Semiconductor Component Analysis",
+      "Curve Tracer Operation",
+      "Transistor and Diode Testing"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This video provides a practical overview of using the Peak Atlas DCA75 semiconductor component analyzer and curve tracer for rapid hardware debugging and component verification.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "sap8XC16Lb8",
+    "url": "https://www.youtube.com/watch?v=sap8XC16Lb8",
+    "title": "#377: How to install a crimp-on BNC connector to RG-8X coax cable",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 255,
+    "view_count": 41000,
+    "thumbnail_url": "https://i.ytimg.com/vi/sap8XC16Lb8/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Coaxial Cable Assembly",
+      "RF Connectors",
+      "Cramping Techniques"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn the proper step-by-step procedure for installing a crimp-on BNC connector onto RG-8X coaxial cable for reliable RF connections.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "KKd_TkJRMAs",
+    "url": "https://www.youtube.com/watch?v=KKd_TkJRMAs",
+    "title": "(Sponsored) How PCBs are Manufactured & Assembled (PCBWay Factory Tour) - Phil's Lab #120",
+    "channel": "Phil's Lab",
+    "duration": 1896,
+    "view_count": 40000,
+    "thumbnail_url": "https://i.ytimg.com/vi/KKd_TkJRMAs/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Manufacturing Process",
+      "Surface Mount Assembly",
+      "Solder Mask and Silkscreen Application",
+      "Inspection and Testing"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This factory tour provides practical insight into the physical limitations and manufacturing steps of PCB fabrication and assembly, which directly informs better design-for-manufacturing practices.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "f-Gc1W2UNRo",
+    "url": "https://www.youtube.com/watch?v=f-Gc1W2UNRo",
+    "title": "#375: Ham Radio Quickie: Ground Radial wires vs. the \"Magic Carpet\" Faraday cloth",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 278,
+    "view_count": 39000,
+    "thumbnail_url": "https://i.ytimg.com/vi/f-Gc1W2UNRo/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "Grounding",
+      "Antenna Radials",
+      "Faraday Shielding"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Provides a quick comparative analysis of traditional ground radial wires versus a Faraday cloth magic carpet for amateur radio antenna grounding.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "0xqt4WF2G7k",
+    "url": "https://www.youtube.com/watch?v=0xqt4WF2G7k",
+    "title": "EEVblog 1744 - NEW Micsig DP700 High Voltage Differential Probe",
+    "channel": "EEVblog",
+    "duration": 2178,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/0xqt4WF2G7k/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "High Voltage Differential Probes",
+      "Oscilloscope Measurement Accessories",
+      "Micsig DP700 Review"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Watch this video to evaluate the performance and usability of the Micsig DP700 high voltage differential probe for safe power electronics measurements.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "2KQc8XP45UA",
+    "url": "https://www.youtube.com/watch?v=2KQc8XP45UA",
+    "title": "EEVblog 1734 - Uni-T UT892 2000V High Voltage Multimeter TESTED",
+    "channel": "EEVblog",
+    "duration": 1563,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/2KQc8XP45UA/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "High Voltage Measurement",
+      "Multimeter Safety Ratings",
+      "Test Equipment Evaluation"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Watch this video to understand the safety considerations, design constraints, and testing procedures for 2000V high-voltage multimeters.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "xVp7yund84w",
+    "url": "https://www.youtube.com/watch?v=xVp7yund84w",
+    "title": "EEVblog 1714 - Presonus Eris Speaker REPAIR (Capacitor Pop Noise)",
+    "channel": "EEVblog",
+    "duration": 1740,
+    "view_count": 37000,
+    "thumbnail_url": "https://i.ytimg.com/vi/xVp7yund84w/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Audio Amplifier Repair",
+      "Troubleshooting Capacitor Pop Noise",
+      "Power Supply Diagnostics"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to learn practical diagnostic and repair techniques for troubleshooting intermittent power and audio noise issues in active studio monitors.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "eI5epLNfXf0",
+    "url": "https://www.youtube.com/watch?v=eI5epLNfXf0",
+    "title": "EEVblog 1736 - TOP 5 Jellybean MOSFET's",
+    "channel": "EEVblog",
+    "duration": 2367,
+    "view_count": 36000,
+    "thumbnail_url": "https://i.ytimg.com/vi/eI5epLNfXf0/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "MOSFET selection",
+      "Jellybean components",
+      "Discrete power switches"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Provides a practical guide to selecting the top general-purpose jellybean MOSFETs for everyday electronic prototyping and repair.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "vBvYHowmRWI",
+    "url": "https://www.youtube.com/watch?v=vBvYHowmRWI",
+    "title": "#352: The ULTIMATE Electrical Engineers Toolkit: Analog Designer's Edition",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 230,
+    "view_count": 36000,
+    "thumbnail_url": "https://i.ytimg.com/vi/vBvYHowmRWI/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Analog Design Tools",
+      "Laboratory Equipment",
+      "Engineering Software"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Discover essential hardware and software tools curated specifically to optimize the workflow of analog circuit designers.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "Gv0oaumkzjg",
+    "url": "https://www.youtube.com/watch?v=Gv0oaumkzjg",
+    "title": "Advanced Digital Hardware Design (Course Release) - Phil's Lab",
+    "channel": "Phil's Lab",
+    "duration": 553,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Gv0oaumkzjg/hqdefault.jpg",
+    "primary_pillar": "Altium Tutorials",
+    "topics": [
+      "Advanced Digital Hardware Design",
+      "High-Speed PCB Design",
+      "Course Announcement"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Provides an overview of a comprehensive advanced digital hardware design curriculum focusing on professional PCB design methodologies.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "VGY1qFE-kC0",
+    "url": "https://www.youtube.com/watch?v=VGY1qFE-kC0",
+    "title": "Useful TIP: What Track Width To Use When Routing PCB?",
+    "channel": "Robert Feranec",
+    "duration": 388,
+    "view_count": 31000,
+    "thumbnail_url": "https://i.ytimg.com/vi/VGY1qFE-kC0/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "Track Width",
+      "PCB Routing",
+      "Current Carrying Capacity",
+      "Trace Sizing"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn practical heuristics and guidelines for determining appropriate PCB track widths based on current requirements and space constraints.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "MkQisz2VF8I",
+    "url": "https://www.youtube.com/watch?v=MkQisz2VF8I",
+    "title": "EEVblog 1739 - UNUSUAL FAULT! in a Beelink Ryzen 9 Mini PC",
+    "channel": "EEVblog",
+    "duration": 885,
+    "view_count": 30000,
+    "thumbnail_url": "https://i.ytimg.com/vi/MkQisz2VF8I/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Mini PC teardown",
+      "Hardware fault diagnosis",
+      "Ryzen system troubleshooting",
+      "Component-level repair"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to observe a methodical hardware troubleshooting process and diagnosis of an unusual fault in a modern high-performance mini PC.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "v1BF9_a0_tA",
+    "url": "https://www.youtube.com/watch?v=v1BF9_a0_tA",
+    "title": "EEVblog 1722 - Manufacturing Hardware War STORY",
+    "channel": "EEVblog",
+    "duration": 1260,
+    "view_count": 30000,
+    "thumbnail_url": "https://i.ytimg.com/vi/v1BF9_a0_tA/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Hardware Manufacturing",
+      "PCB Production Pitfalls",
+      "Supply Chain Management"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Provides practical lessons learned from real-world hardware manufacturing failures and production scaling challenges.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "uLoV_Ve--PY",
+    "url": "https://www.youtube.com/watch?v=uLoV_Ve--PY",
+    "title": "#347: Quick test of the 40m Halfwave End-Fed antenna using a 49:1 transformer / UNUN",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 215,
+    "view_count": 28000,
+    "thumbnail_url": "https://i.ytimg.com/vi/uLoV_Ve--PY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Antenna design",
+      "RF transformers",
+      "UNUN 49:1",
+      "Impedance matching"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this quick experimental test to see the practical impedance matching and performance of a 49:1 UNUN transformer with a halfwave end-fed antenna.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "bcvq30J4SnQ",
+    "url": "https://www.youtube.com/watch?v=bcvq30J4SnQ",
+    "title": "How to Design Custom PCB in 3 Hours | Full Tutorial | EasyEDA",
+    "channel": "Robert Feranec",
+    "duration": 13254,
+    "view_count": 27000,
+    "thumbnail_url": "https://i.ytimg.com/vi/bcvq30J4SnQ/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "EasyEDA workflow",
+      "Schematic capture",
+      "PCB routing",
+      "Gerber generation"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This comprehensive walkthrough demonstrates the end-to-end process of creating a custom printed circuit board using EasyEDA.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "Ifb6nKOu2Go",
+    "url": "https://www.youtube.com/watch?v=Ifb6nKOu2Go",
+    "title": "How to hack a chip? Watch this example",
+    "channel": "Robert Feranec",
+    "duration": 4587,
+    "view_count": 27000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Ifb6nKOu2Go/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Chip hacking",
+      "Hardware reverse engineering",
+      "IC decapsulation",
+      "Silicon security"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a practical walkthrough of hardware reverse engineering and chip-level analysis techniques.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "6RFsq7tEPQk",
+    "url": "https://www.youtube.com/watch?v=6RFsq7tEPQk",
+    "title": "Machines That Build Your Electronics – Factory Tour | Meline Group",
+    "channel": "Robert Feranec",
+    "duration": 2802,
+    "view_count": 26000,
+    "thumbnail_url": "https://i.ytimg.com/vi/6RFsq7tEPQk/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "SMT Placement",
+      "PCB Assembly Manufacturing",
+      "Pick and Place Machines",
+      "Reflow Soldering"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This factory tour provides a practical look inside modern electronics manufacturing lines, showing how pick-and-place machines, SMT lines, and inspection systems physically build PCBs.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "XcwzCpw295I",
+    "url": "https://www.youtube.com/watch?v=XcwzCpw295I",
+    "title": "EEVblog 1709 - Haasoscope Pro USB Oscilloscope: An Oscilloscope Oddity",
+    "channel": "EEVblog",
+    "duration": 2796,
+    "view_count": 25000,
+    "thumbnail_url": "https://i.ytimg.com/vi/XcwzCpw295I/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "USB Oscilloscopes",
+      "Hardware Debugging Tools",
+      "Mixed-Signal Test Equipment"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This teardown and overview of the Haasoscope Pro USB oscilloscope provides practical insight into alternative, low-cost mixed-signal debugging hardware.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "aXjcSAsHkRQ",
+    "url": "https://www.youtube.com/watch?v=aXjcSAsHkRQ",
+    "title": "PCB Layout Finished 10x Faster with AI? Here’s How...",
+    "channel": "Robert Feranec",
+    "duration": 7473,
+    "view_count": 24000,
+    "thumbnail_url": "https://i.ytimg.com/vi/aXjcSAsHkRQ/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "AI-assisted PCB layout",
+      "Routing automation",
+      "PCB design workflow optimization"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to understand the current capabilities and limitations of AI-driven tools in accelerating the PCB layout and routing process.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "2QXDinW_yKM",
+    "url": "https://www.youtube.com/watch?v=2QXDinW_yKM",
+    "title": "Factory Tour in China - How Boards Are Made | SenRuiDa PCBA",
+    "channel": "Robert Feranec",
+    "duration": 749,
+    "view_count": 24000,
+    "thumbnail_url": "https://i.ytimg.com/vi/2QXDinW_yKM/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Manufacturing",
+      "PCBA Assembly",
+      "SMT Placement",
+      "Factory Quality Control"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This factory tour provides a practical look at how bare PCBs transition through SMT lines, soldering, and inspection to become fully assembled circuit boards.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "HLmty8KcOd4",
+    "url": "https://www.youtube.com/watch?v=HLmty8KcOd4",
+    "title": "EEVblog 1743 - Mechanical Vibration Detection with your Oscilloscope Probe",
+    "channel": "EEVblog",
+    "duration": 540,
+    "view_count": 24000,
+    "thumbnail_url": "https://i.ytimg.com/vi/HLmty8KcOd4/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Oscilloscope Probes",
+      "Mechanical Vibration",
+      "Sensor Applications"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Learn how to use a standard oscilloscope probe as an improvised mechanical vibration sensor for quick lab diagnostics.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "km6sJSXot74",
+    "url": "https://www.youtube.com/watch?v=km6sJSXot74",
+    "title": "EEVblog 1707 - REPAIR: Goal Zero Yeti 400 Lithium Battery",
+    "channel": "EEVblog",
+    "duration": 1303,
+    "view_count": 24000,
+    "thumbnail_url": "https://i.ytimg.com/vi/km6sJSXot74/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Portable Power Stations",
+      "Lithium Battery Packs",
+      "Troubleshooting & Repair"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to learn practical diagnostic and repair techniques for portable lithium battery power stations.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "YbvJGekAHYw",
+    "url": "https://www.youtube.com/watch?v=YbvJGekAHYw",
+    "title": "EEVblog 1715 - Euler Precision eSAP-30 3GHz Active Probe REVIEW",
+    "channel": "EEVblog",
+    "duration": 1315,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/YbvJGekAHYw/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Active Probes",
+      "High-Frequency Measurement",
+      "Oscilloscope Probing"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this to see a detailed technical teardown and performance review of a 3GHz active probe, highlighting its practical utility for high-speed signal measurements in the lab.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "r7s9omZaWic",
+    "url": "https://www.youtube.com/watch?v=r7s9omZaWic",
+    "title": "#419: Back to Basics: Comprehensive Guide to using an Analog VOM (volt-ohm-milliammeter)",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1931,
+    "view_count": 22000,
+    "thumbnail_url": "https://i.ytimg.com/vi/r7s9omZaWic/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Analog VOM Operation",
+      "Voltage and Current Measurement",
+      "Resistance Measurement",
+      "Basic Test Instrumentation"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This comprehensive guide provides a fundamental understanding of how to properly operate and interpret measurements from an analog volt-ohm-milliammeter.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "XmUsA62CSuA",
+    "url": "https://www.youtube.com/watch?v=XmUsA62CSuA",
+    "title": "#398: My  build of the SolderSmoke Challenge Direct Conversion Receiver for 40m",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 783,
+    "view_count": 21000,
+    "thumbnail_url": "https://i.ytimg.com/vi/XmUsA62CSuA/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Direct Conversion Receiver",
+      "RF Circuit Building",
+      "Analog Electronics"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watching a practical implementation of the SolderSmoke Challenge direct conversion receiver provides valuable insights into analog RF circuit construction and troubleshooting.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "FRHU7EgSwgU",
+    "url": "https://www.youtube.com/watch?v=FRHU7EgSwgU",
+    "title": "#402: Overview of the Sysjoint SV4401A Vector Network Analyzer from Chelegance",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 574,
+    "view_count": 20000,
+    "thumbnail_url": "https://i.ytimg.com/vi/FRHU7EgSwgU/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Vector Network Analyzer",
+      "RF Measurements",
+      "Test Equipment"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video provides a helpful overview of the Sysjoint SV4401A VNA, demonstrating its practical use and features for RF testing in the lab.",
     "is_filler": false,
     "signal_score": 7
   }
