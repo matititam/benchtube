@@ -1,178 +1,613 @@
 [
   {
-    "video_id": "2AXv49dDQJw",
-    "url": "https://www.youtube.com/watch?v=2AXv49dDQJw",
-    "mentions_count": 3,
-    "total_comment_upvotes": 26,
-    "subreddits": [
-      "ElectricalEngineering"
-    ],
-    "timestamps": [],
-    "comments": [
-      {
-        "subreddit": "ElectricalEngineering",
-        "score": 16,
-        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y6ja1g/electricity_flow/19t90d17cza2o/",
-        "body": "I’m just gonna leave this here: https://m.youtube.com/watch?v=2AXv49dDQJw"
-      },
-      {
-        "subreddit": "ElectricalEngineering",
-        "score": 9,
-        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y6ja1g/electricity_flow/19t90o5aqznwl/",
-        "body": "Upvote for alpha phoenix!\n\nhttps://m.youtube.com/watch?v=2AXv49dDQJw"
-      },
-      {
-        "subreddit": "ElectricalEngineering",
-        "score": 1,
-        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y6ja1g/electricity_flow/19t9wag6quklg/",
-        "body": "Not too fast to detect at all:\n\nhttps://m.youtube.com/watch?v=2AXv49dDQJw"
-      }
-    ],
-    "title": "Watch electricity hit a fork in the road at half a billion frames per second",
-    "channel": "AlphaPhoenix",
-    "thumbnail_url": "https://i.ytimg.com/vi/2AXv49dDQJw/hqdefault.jpg",
+    "video_id": "icRzEZF3eZo",
+    "url": "https://www.youtube.com/watch?v=icRzEZF3eZo",
+    "title": "What Every PCB Designer Should Know - Return Current Path (with Eric Bogatin)",
+    "channel": "Robert Feranec",
+    "duration": 3080,
+    "view_count": 237766,
+    "thumbnail_url": "https://i.ytimg.com/vi/icRzEZF3eZo/hqdefault.jpg",
     "primary_pillar": "Signal & Power Integrity",
     "topics": [
-      "Wave propagation",
-      "Transmission lines",
-      "High-speed imaging",
-      "Electromagnetic wavefronts"
+      "Return Current Paths",
+      "Signal Integrity",
+      "PCB Design",
+      "Electromagnetic Fields"
     ],
-    "format": "Lab Measurement Demo",
     "difficulty": "Intermediate",
-    "why_recommended": "Visually demonstrates high-speed wave propagation, reflections, and transmission line behavior at half a billion frames per second, offering deep intuition for signal integrity concepts.",
-    "is_self_promo": false,
-    "signal_score": 8
+    "why_watch": "Eric Bogatin clearly explains how return currents actually flow through reference planes to prevent high-speed signal integrity and EMI failures.",
+    "is_filler": false,
+    "signal_score": 10
   },
   {
-    "video_id": "mmMshWVvf60",
-    "url": "https://www.youtube.com/watch?v=mmMshWVvf60",
-    "mentions_count": 1,
-    "total_comment_upvotes": 2,
-    "subreddits": [
-      "PrintedCircuitBoard"
-    ],
-    "timestamps": [],
-    "comments": [
-      {
-        "subreddit": "PrintedCircuitBoard",
-        "score": 2,
-        "permalink": "https://reddit.com/r/PrintedCircuitBoard/comments/1xcirfx/video_pcb_fabrication_steps/19rhoxb7xqkxu/",
-        "body": "Appreciate the content. Without any intention of hurting your feelings, your cadence is exhausting. [this is an example of an engaging cadence](https://youtu.be/mmMshWVvf60?si=gkulAWZWnEBS63XL) and it shouldn't matter, because the content you made is great and missing all the stupid fluff this other guy put in his video. I like stripped bare content, but work on your voice recording or use an Ai voice over. \n\nI suck at this myself, just trying to help with future videos"
-      }
-    ],
-    "title": "Everything You Need to Know About Soft Switching (Switching Loss, ZVS, ZCS)",
-    "channel": "ElectrArc240",
-    "thumbnail_url": "https://i.ytimg.com/vi/mmMshWVvf60/hqdefault.jpg",
-    "primary_pillar": "Power Electronics (SMPS)",
+    "video_id": "Fj9M2CK2cX0",
+    "url": "https://www.youtube.com/watch?v=Fj9M2CK2cX0",
+    "title": "Watch How a PCB Layout Change Makes Big Difference - with Eric Bogatin (Ground bounce)",
+    "channel": "Robert Feranec",
+    "duration": 3972,
+    "view_count": 49971,
+    "thumbnail_url": "https://i.ytimg.com/vi/Fj9M2CK2cX0/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
     "topics": [
-      "Soft Switching",
-      "ZVS",
-      "ZCS",
-      "Switching Loss Reduction"
+      "Ground bounce",
+      "PCB layout optimization",
+      "Return current paths",
+      "Signal integrity"
     ],
-    "format": "Deep-Dive Lecture",
     "difficulty": "Senior",
-    "why_recommended": "This video covers fundamental advanced power electronics topologies and concepts like Zero Voltage Switching (ZVS) and Zero Current Switching (ZCS), which are critical for minimizing switching losses in high-frequency SMPS design.",
-    "is_self_promo": false,
+    "why_watch": "Eric Bogatin demonstrates through practical measurement how a simple PCB layout modification drastically reduces ground bounce and improves signal integrity.",
+    "is_filler": false,
+    "signal_score": 10
+  },
+  {
+    "video_id": "LO9AO0XTX3M",
+    "url": "https://www.youtube.com/watch?v=LO9AO0XTX3M",
+    "title": "KiCad 9: Design & assemble an ESP32 IoT 4-layer PCB loaded with goodies **A Complete Guide**",
+    "channel": "Tech Explorations",
+    "duration": 21141,
+    "view_count": 257732,
+    "thumbnail_url": "https://i.ytimg.com/vi/LO9AO0XTX3M/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 9",
+      "ESP32",
+      "4-layer PCB design",
+      "PCB assembly"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive tutorial walks through the complete end-to-end design and assembly process of an ESP32 IoT device on a 4-layer board using KiCad 9.",
+    "is_filler": false,
     "signal_score": 9
   },
   {
-    "video_id": "0jzLDe950AY",
-    "url": "https://www.youtube.com/watch?v=0jzLDe950AY",
-    "mentions_count": 1,
-    "total_comment_upvotes": 1,
-    "subreddits": [
-      "ElectricalEngineering"
+    "video_id": "O-zNn5k5Bn4",
+    "url": "https://www.youtube.com/watch?v=O-zNn5k5Bn4",
+    "title": "KiCad 9 Hardware Design Tutorial (TI MSPM0) (1/2 Schematic) - Phil's Lab #165",
+    "channel": "Phil's Lab",
+    "duration": 6977,
+    "view_count": 248000,
+    "thumbnail_url": "https://i.ytimg.com/vi/O-zNn5k5Bn4/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 9 Schematic Design",
+      "TI MSPM0 Microcontroller",
+      "Hardware Design Workflow",
+      "Schematic Symbols and Hierarchy"
     ],
-    "timestamps": [],
-    "comments": [
-      {
-        "subreddit": "ElectricalEngineering",
-        "score": 1,
-        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y5d3qg/aligning_phases_of_two_disparate_ac_wave_forms/19t6jz0nwi0gz/",
-        "body": "If you have some way to affect the frequency of at least one source somewhat, a [PLL](https://www.youtube.com/watch?v=0jzLDe950AY) would work great.\n\nSome large power stations do it manually, there's videos of operators staring at the [synchroscope](https://en.wikipedia.org/wiki/Synchroscope) and hitting the big switch when it's moving very slowly and hits zero"
-      }
-    ],
-    "title": "Introduction to Phase Locked Loops",
-    "channel": "Kenneth Finnegan",
-    "thumbnail_url": "https://i.ytimg.com/vi/0jzLDe950AY/hqdefault.jpg",
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive tutorial demonstrates professional schematic capture workflows and design practices in the latest KiCad 9 using a Texas Instruments MSPM0 microcontroller.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "EF7SxgcDfCo",
+    "url": "https://www.youtube.com/watch?v=EF7SxgcDfCo",
+    "title": "What Every PCB Designer Should Know - Crosstalk Explained (with Eric Bogatin)",
+    "channel": "Robert Feranec",
+    "duration": 3062,
+    "view_count": 125950,
+    "thumbnail_url": "https://i.ytimg.com/vi/EF7SxgcDfCo/hqdefault.jpg",
     "primary_pillar": "Signal & Power Integrity",
     "topics": [
-      "Phase Locked Loops",
-      "Frequency Synthesis",
-      "Synchronization"
+      "Crosstalk",
+      "Coupling Mechanisms",
+      "Signal Integrity",
+      "PCB Design Guidelines"
     ],
-    "format": "Deep-Dive Lecture",
     "difficulty": "Intermediate",
-    "why_recommended": "Kenneth Finnegan provides a clear and educational explanation of how Phase Locked Loops work, which is fundamental for clock generation and signal synchronization in high-speed digital and RF design.",
-    "is_self_promo": false,
-    "signal_score": 8
+    "why_watch": "Eric Bogatin breaks down the fundamental physics and mitigation techniques of crosstalk to help PCB designers prevent signal integrity failures.",
+    "is_filler": false,
+    "signal_score": 9
   },
   {
     "video_id": "igQWdVGZGpI",
     "url": "https://www.youtube.com/watch?v=igQWdVGZGpI",
-    "mentions_count": 1,
-    "total_comment_upvotes": 1,
-    "subreddits": [
-      "ECE"
-    ],
-    "timestamps": [],
-    "comments": [
-      {
-        "subreddit": "ECE",
-        "score": 1,
-        "permalink": "https://reddit.com/r/ECE/comments/1xp3lqn/creating_projects_as_a_firstyear_ece_student/19s7l8lc5rzt0/",
-        "body": "[https://www.youtube.com/watch?v=O-zNn5k5Bn4](https://www.youtube.com/watch?v=O-zNn5k5Bn4)\n\n[https://www.youtube.com/watch?v=igQWdVGZGpI](https://www.youtube.com/watch?v=igQWdVGZGpI)\n\n[https://www.khanacademy.org/science/electrical-engineering/ee-circuit-analysis-topic](https://www.khanacademy.org/science/electrical-engineering/ee-circuit-analysis-topic)\n\nYup..."
-      }
-    ],
     "title": "KiCad 9 Hardware Design Tutorial (TI MSPM0) (2/2 PCB) - Phil's Lab #166",
-    "channel": "Phil’s Lab",
+    "channel": "Phil's Lab",
+    "duration": 9105,
+    "view_count": 114000,
     "thumbnail_url": "https://i.ytimg.com/vi/igQWdVGZGpI/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 9",
+      "PCB Layout",
+      "TI MSPM0 Microcontroller",
+      "Hardware Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn complete end-to-end PCB layout techniques using the latest KiCad 9 features for a TI MSPM0 microcontroller design.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "w4cxLPl2Wsg",
+    "url": "https://www.youtube.com/watch?v=w4cxLPl2Wsg",
+    "title": "Hard and soft switching of PWM converters",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 2026,
+    "view_count": 78499,
+    "thumbnail_url": "https://i.ytimg.com/vi/w4cxLPl2Wsg/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Hard Switching",
+      "Soft Switching",
+      "PWM Converters",
+      "Switching Losses"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "This video provides a deep theoretical and practical analysis of hard and soft switching mechanisms in PWM converters to help reduce switching losses.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "OD8mBSsJfJk",
+    "url": "https://www.youtube.com/watch?v=OD8mBSsJfJk",
+    "title": "Forward Converter",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1376,
+    "view_count": 65313,
+    "thumbnail_url": "https://i.ytimg.com/vi/OD8mBSsJfJk/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Forward Converter Topology",
+      "Transformer Reset Mechanisms",
+      "Magnetic Design in SMPS"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Prof. Sam Ben-Yaakov provides a rigorous, theoretical and practical breakdown of forward converter operation and transformer reset dynamics.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "fQ1BTyvXfKw",
+    "url": "https://www.youtube.com/watch?v=fQ1BTyvXfKw",
+    "title": "PCB Via Fencing & Edge Plating Basics - Phil's Lab #175",
+    "channel": "Phil's Lab",
+    "duration": 1641,
+    "view_count": 41000,
+    "thumbnail_url": "https://i.ytimg.com/vi/fQ1BTyvXfKw/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "Via Fencing",
+      "Edge Plating",
+      "PCB Shielding",
+      "EMI Mitigation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn practical PCB layout techniques for via fencing and edge plating to effectively contain high-frequency fields and improve EMC performance.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "FQjvnu6CLWc",
+    "url": "https://www.youtube.com/watch?v=FQjvnu6CLWc",
+    "title": "USB 3.1 to Gigabit Ethernet Adapter Hardware Design - Phil's Lab #174",
+    "channel": "Phil's Lab",
+    "duration": 2422,
+    "view_count": 38000,
+    "thumbnail_url": "https://i.ytimg.com/vi/FQjvnu6CLWc/hqdefault.jpg",
     "primary_pillar": "PCB Layout & Stackup",
     "topics": [
-      "KiCad",
-      "PCB Design",
-      "Microcontrollers",
-      "Schematic Capture"
+      "USB 3.1 Interface Design",
+      "Gigabit Ethernet PHY Routing",
+      "High-Speed Differential Pairs",
+      "Power Distribution Network"
     ],
-    "format": "Deep-Dive Lecture",
+    "difficulty": "Senior",
+    "why_watch": "Learn how to architect and route a complex high-speed USB-to-Ethernet adapter board following rigorous signal integrity and layout practices.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "sqQzBxfECj4",
+    "url": "https://www.youtube.com/watch?v=sqQzBxfECj4",
+    "title": "Current sensing in power electronics systems",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1256,
+    "view_count": 113506,
+    "thumbnail_url": "https://i.ytimg.com/vi/sqQzBxfECj4/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Current sensing techniques",
+      "Shunt resistors and current transformers",
+      "Isolated current measurement"
+    ],
     "difficulty": "Intermediate",
-    "why_recommended": "Phil's Lab provides exceptional, practical end-to-end hardware design tutorials utilizing professional EDA tools like KiCad, making it highly valuable for practicing PCB layout engineers.",
-    "is_self_promo": false,
+    "why_watch": "Professor Sam Ben-Yaakov provides a thorough theoretical and practical overview of current sensing methodologies critical for power electronics design.",
+    "is_filler": false,
     "signal_score": 8
   },
   {
-    "video_id": "vgmqUhvQlww",
-    "url": "https://www.youtube.com/watch?v=vgmqUhvQlww",
-    "mentions_count": 1,
-    "total_comment_upvotes": 0,
-    "subreddits": [
-      "ElectricalEngineering"
-    ],
-    "timestamps": [],
-    "comments": [
-      {
-        "subreddit": "ElectricalEngineering",
-        "score": -1,
-        "permalink": "https://reddit.com/r/ElectricalEngineering/comments/1y5yjfn/in_work_do_you_design_circuits_from_scratch/19t7s4wva8vq9/",
-        "body": "No, never. I worked at a power plant built decades ago. I worked at a medical device company experimenting on both finished products and products in development. You can find some design work with some elements being from scratch but that's not the norm. Especially with a BS.\n\nI had 3 EE labs with weekly projects to build and measure with oscilloscope. I never felt I needed more practice on my own. Plus some with the 2 Computer Engineering courses I had to take. Don't reinvent CMOS or an astable multivibrator or whatever, look at an existing design and understand it. Maybe modify a circuit mad"
-      }
-    ],
-    "title": "Everything is Better: GaN vs Silicon Power Supplies",
-    "channel": "ElectrArc240",
-    "thumbnail_url": "https://i.ytimg.com/vi/vgmqUhvQlww/hqdefault.jpg",
-    "primary_pillar": "Power Electronics (SMPS)",
+    "video_id": "1EwopQ1TBt0",
+    "url": "https://www.youtube.com/watch?v=1EwopQ1TBt0",
+    "title": "How To Reduce PCB Cost (Fab + Assembly) - Phil's Lab #178",
+    "channel": "Phil's Lab",
+    "duration": 1799,
+    "view_count": 70000,
+    "thumbnail_url": "https://i.ytimg.com/vi/1EwopQ1TBt0/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
     "topics": [
-      "GaN semiconductors",
-      "Silicon power supplies",
-      "Switch-mode power supplies",
-      "Power semiconductor comparison"
+      "PCB fabrication cost optimization",
+      "PCB assembly cost reduction",
+      "Component selection strategies",
+      "Design for Manufacturing (DFM)"
     ],
-    "format": "Deep-Dive Lecture",
     "difficulty": "Intermediate",
-    "why_recommended": "Compares wide-bandgap GaN technology with traditional silicon in power supplies, offering good engineering perspective on modern SMPS design trade-offs.",
-    "is_self_promo": false,
+    "why_watch": "Learn practical design choices and DFM guidelines that directly lower bare-board fabrication and surface-mount assembly costs.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "fq_dKlRanH0",
+    "url": "https://www.youtube.com/watch?v=fq_dKlRanH0",
+    "title": "EEVblog 1778 - Product Power Measurement Masterclass (µTimer Part 3)",
+    "channel": "EEVblog",
+    "duration": 2395,
+    "view_count": 60000,
+    "thumbnail_url": "https://i.ytimg.com/vi/fq_dKlRanH0/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Power Measurement",
+      "Instrumentation",
+      "Current Shunts",
+      "Low Power Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This masterclass provides a practical demonstration of techniques and instrumentation used for accurate low-power measurement in embedded systems.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "PRzytyqwK5U",
+    "url": "https://www.youtube.com/watch?v=PRzytyqwK5U",
+    "title": "#417: What is the Transition Frequency (fT) of a transistor - and how to test it.",
+    "channel": "w2aew",
+    "duration": 834,
+    "view_count": 60000,
+    "thumbnail_url": "https://i.ytimg.com/vi/PRzytyqwK5U/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Transistor Characterization",
+      "Transition Frequency (fT)",
+      "RF Measurements",
+      "BJT / FET High-Frequency Limitations"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video clearly explains the theoretical definition of a transistor's transition frequency (fT) and demonstrates a practical bench test setup to measure it using standard lab equipment.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "zdieFtrvjew",
+    "url": "https://www.youtube.com/watch?v=zdieFtrvjew",
+    "title": "KiCad 9.0 – Getting Started Part 6- Laying Out Your First PCB | DigiKey",
+    "channel": "DigiKey",
+    "duration": 1071,
+    "view_count": 47138,
+    "thumbnail_url": "https://i.ytimg.com/vi/zdieFtrvjew/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 9.0",
+      "PCB Layout",
+      "Design Rule Checking",
+      "Routing Basics"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This tutorial provides a clear, step-by-step walkthrough of routing and laying out a printed circuit board using the new features in KiCad 9.0.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "W0bmmF1wTEs",
+    "url": "https://www.youtube.com/watch?v=W0bmmF1wTEs",
+    "title": "How to Design a USB-C Power Supply (5V–28V) in 3 Hours | Full Tutorial | EasyEDA",
+    "channel": "Robert Feranec",
+    "duration": 11277,
+    "view_count": 43000,
+    "thumbnail_url": "https://i.ytimg.com/vi/W0bmmF1wTEs/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "USB-C PD Protocol",
+      "Switching Regulators",
+      "DC-DC Power Supply Design",
+      "EasyEDA Workflow"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive tutorial walks through the complete end-to-end schematic and layout process for a high-voltage USB-C power delivery supply.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "f9bXY4pD8xw",
+    "url": "https://www.youtube.com/watch?v=f9bXY4pD8xw",
+    "title": "STM32 + Segger Real-Time Transfer (RTT) Debugging Basics - Phil's Lab #177",
+    "channel": "Phil's Lab",
+    "duration": 1351,
+    "view_count": 35000,
+    "thumbnail_url": "https://i.ytimg.com/vi/f9bXY4pD8xw/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "STM32 Microcontrollers",
+      "Segger RTT Debugging",
+      "Real-Time Data Transfer",
+      "Firmware Development"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to implement Segger Real-Time Transfer (RTT) on STM32 microcontrollers for high-speed, non-blocking firmware debugging and logging.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "m0mgRtaV0Gg",
+    "url": "https://www.youtube.com/watch?v=m0mgRtaV0Gg",
+    "title": "KiCad 9 Complete: Design PCBs Like a Pro",
+    "channel": "sm Tronics",
+    "duration": 4357,
+    "view_count": 33712,
+    "thumbnail_url": "https://i.ytimg.com/vi/m0mgRtaV0Gg/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "Schematic Capture",
+      "PCB Layout",
+      "Design Rule Checking",
+      "Gerber Generation"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This comprehensive tutorial walks through the complete workflow of designing professional printed circuit boards using KiCad 9.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "3FGNw28xBr0",
+    "url": "https://www.youtube.com/watch?v=3FGNw28xBr0",
+    "title": "KiCAD 7 PCB Layout in 5 steps",
+    "channel": "The Circuit Archive",
+    "duration": 796,
+    "view_count": 1067197,
+    "thumbnail_url": "https://i.ytimg.com/vi/3FGNw28xBr0/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 7",
+      "PCB Layout Workflow",
+      "Design Rules Check",
+      "Routing Basics"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This video provides a fast and structured 5-step overview of the PCB layout workflow in KiCad 7, making it ideal for engineers transitioning to the tool.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "d9_-lQq8ShE",
+    "url": "https://www.youtube.com/watch?v=d9_-lQq8ShE",
+    "title": "KiCad for Beginners | Step by Step Tutorial to get started | 2025",
+    "channel": "DIY Hideout",
+    "duration": 1418,
+    "view_count": 477451,
+    "thumbnail_url": "https://i.ytimg.com/vi/d9_-lQq8ShE/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "Schematic Capture",
+      "PCB Layout",
+      "Design Rule Check"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This step-by-step tutorial provides a solid foundational walkthrough of using KiCad for modern PCB design workflows.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "aKSIhqiKjm4",
+    "url": "https://www.youtube.com/watch?v=aKSIhqiKjm4",
+    "title": "Apparently You Can Hack an Air Conditioner! (+30% Power)",
+    "channel": "GreatScott!",
+    "duration": 726,
+    "view_count": 399000,
+    "thumbnail_url": "https://i.ytimg.com/vi/aKSIhqiKjm4/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Inverter Control",
+      "Power Optimization",
+      "Reverse Engineering Hardware",
+      "Energy Efficiency"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This video explores the reverse engineering and modification of an air conditioner's inverter board to safely increase its heating and cooling power output.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "8JnHdr30v4g",
+    "url": "https://www.youtube.com/watch?v=8JnHdr30v4g",
+    "title": "EEVblog 1780 - Ledger Hardware Supply Chain Attack Examined",
+    "channel": "EEVblog",
+    "duration": 1928,
+    "view_count": 224000,
+    "thumbnail_url": "https://i.ytimg.com/vi/8JnHdr30v4g/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Supply Chain Security",
+      "Hardware Security",
+      "Microcontroller Tampering"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Understand the vectors and implications of a sophisticated hardware supply chain attack on secure cryptographic devices.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "y0UkxnTC1p4",
+    "url": "https://www.youtube.com/watch?v=y0UkxnTC1p4",
+    "title": "GPS Has a HUGE Problem… That We Can Fix? (RTK GPS)",
+    "channel": "GreatScott!",
+    "duration": 718,
+    "view_count": 173000,
+    "thumbnail_url": "https://i.ytimg.com/vi/y0UkxnTC1p4/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "RTK GPS",
+      "GNSS Precision",
+      "Carrier Phase Tracking",
+      "Differential GPS"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand how Real-Time Kinematic (RTK) GPS improves standard positioning accuracy to the centimeter level using carrier phase corrections.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "zkjdM56bA2M",
+    "url": "https://www.youtube.com/watch?v=zkjdM56bA2M",
+    "title": "Stop Trusting Breadboards! Here’s Why!",
+    "channel": "GreatScott!",
+    "duration": 662,
+    "view_count": 141000,
+    "thumbnail_url": "https://i.ytimg.com/vi/zkjdM56bA2M/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Breadboard Parasitics",
+      "High Frequency Signal Integrity",
+      "Power Distribution Impedance",
+      "Prototyping Limitations"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand the electrical limitations of solderless breadboards such as stray capacitance and high parasitic inductance that cause unexpected circuit behavior.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "vV-yWVZqQQ8",
+    "url": "https://www.youtube.com/watch?v=vV-yWVZqQQ8",
+    "title": "KiCad Design Tutorial (Part 1): Creating a circuit diagram in 6 easy steps (German)",
+    "channel": "maker-garage-de",
+    "duration": 1366,
+    "view_count": 112036,
+    "thumbnail_url": "https://i.ytimg.com/vi/vV-yWVZqQQ8/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "Schematic Capture",
+      "Symbol Creation",
+      "Hierarchical Design"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This tutorial walks through the foundational steps of creating a robust schematic diagram using KiCad for beginners.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "EQwfvJbd6uM",
+    "url": "https://www.youtube.com/watch?v=EQwfvJbd6uM",
+    "title": "EEVblog 1788 - AI put in a PCB Spark Gap, will it work?",
+    "channel": "EEVblog",
+    "duration": 1467,
+    "view_count": 101000,
+    "thumbnail_url": "https://i.ytimg.com/vi/EQwfvJbd6uM/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Spark Gap Design",
+      "ESD Protection",
+      "AI Generated PCB Layout",
+      "High Voltage Breakdown"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Dave Jones evaluates the practical feasibility and safety of an AI-generated PCB spark gap design for transient protection.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "vWmwu_2gvqE",
+    "url": "https://www.youtube.com/watch?v=vWmwu_2gvqE",
+    "title": "KiCad Design Tutorial (Part 2): Create a PCB in 8 Steps (German)",
+    "channel": "maker-garage-de",
+    "duration": 1903,
+    "view_count": 91024,
+    "thumbnail_url": "https://i.ytimg.com/vi/vWmwu_2gvqE/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad PCB Layout",
+      "PCB Design Workflow",
+      "Routing and Stackup"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This tutorial provides a clear, step-by-step walkthrough of taking a schematic to a finished PCB layout using KiCad.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "iMxp-Psls20",
+    "url": "https://www.youtube.com/watch?v=iMxp-Psls20",
+    "title": "EEVblog 1786 - OWON ADS3500A 500MHz Oscilloscope TEARDOWN",
+    "channel": "EEVblog",
+    "duration": 2150,
+    "view_count": 88000,
+    "thumbnail_url": "https://i.ytimg.com/vi/iMxp-Psls20/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Oscilloscope hardware architecture",
+      "PCB teardown and component analysis",
+      "Analog front-end design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Watch this video to understand the internal component selection, signal path layout, and build quality of a modern 500MHz digital storage oscilloscope.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "So718dYV6Ys",
+    "url": "https://www.youtube.com/watch?v=So718dYV6Ys",
+    "title": "EEVblog 1779 - Amazing LCD Physics! (µTimer Part 4)",
+    "channel": "EEVblog",
+    "duration": 774,
+    "view_count": 83000,
+    "thumbnail_url": "https://i.ytimg.com/vi/So718dYV6Ys/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Liquid Crystal Display Physics",
+      "Multiplexed LCD Driving",
+      "Glass Substrate Assembly"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Understand the fascinating physical principles and multiplexing techniques behind liquid crystal displays used in hardware prototypes.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "2ZKOv0lt9vg",
+    "url": "https://www.youtube.com/watch?v=2ZKOv0lt9vg",
+    "title": "EEVblog 1787 - Top 5 Jellybean Diodes",
+    "channel": "EEVblog",
+    "duration": 2554,
+    "view_count": 57000,
+    "thumbnail_url": "https://i.ytimg.com/vi/2ZKOv0lt9vg/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Diodes",
+      "Component Selection",
+      "Analog Hardware Design"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Provides a practical overview of essential jellybean diodes every hardware engineer should keep in stock.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "xlWkWXusVhk",
+    "url": "https://www.youtube.com/watch?v=xlWkWXusVhk",
+    "title": "EEVblog 1782 - Trezor Safe 3 Hardware Wallet Teardown Inspection",
+    "channel": "EEVblog",
+    "duration": 2459,
+    "view_count": 56000,
+    "thumbnail_url": "https://i.ytimg.com/vi/xlWkWXusVhk/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Hardware Security",
+      "Consumer Electronics Teardown",
+      "Microcontroller Architecture",
+      "Secure Element ICs"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This teardown provides a practical examination of the component selection, PCB layout techniques, and physical security measures implemented in a commercial hardware wallet.",
+    "is_filler": false,
     "signal_score": 7
   }
 ]
