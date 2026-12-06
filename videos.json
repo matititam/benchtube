@@ -159,6 +159,25 @@
     "signal_score": 9
   },
   {
+    "video_id": "OXibsOzjipw",
+    "url": "https://www.youtube.com/watch?v=OXibsOzjipw",
+    "title": "Flyback converter",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1216,
+    "view_count": 280627,
+    "thumbnail_url": "https://i.ytimg.com/vi/OXibsOzjipw/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Flyback Converter Topology",
+      "Switch-Mode Power Supplies",
+      "Transformer Design"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Prof. Sam Ben-Yaakov provides a rigorous, foundational analysis of flyback converter operation and principles.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
     "video_id": "PlXd3lLZ4vc",
     "url": "https://www.youtube.com/watch?v=PlXd3lLZ4vc",
     "title": "KiCad 7 STM32 Bluetooth Hardware Design (2/2 PCB) - Phil's Lab #128",
@@ -395,6 +414,26 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Phil explains the fundamentals of designing high-performance PCB stack-ups and layer build-ups to ensure controlled impedance and signal integrity.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "QoU0WWNgO2g",
+    "url": "https://www.youtube.com/watch?v=QoU0WWNgO2g",
+    "title": "KiCad 9: Design an ESP32-S3 IoT 4-layer PCB with sensor and QWIIC interface. Complete Guide.",
+    "channel": "made by morten",
+    "duration": 12135,
+    "view_count": 85020,
+    "thumbnail_url": "https://i.ytimg.com/vi/QoU0WWNgO2g/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "KiCad 9",
+      "ESP32-S3",
+      "4-layer PCB design",
+      "QWIIC interface"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This comprehensive tutorial walks through designing a complete 4-layer IoT hardware platform featuring an ESP32-S3 and QWIIC sensors using KiCad 9.",
     "is_filler": false,
     "signal_score": 9
   },
@@ -1195,6 +1234,46 @@
     "signal_score": 9
   },
   {
+    "video_id": "oBVi0smvm8Q",
+    "url": "https://www.youtube.com/watch?v=oBVi0smvm8Q",
+    "title": "Bilinear Transform IIR Filter Design (STM32 DSP) - Phil's Lab #159",
+    "channel": "Phil's Lab",
+    "duration": 1403,
+    "view_count": 16000,
+    "thumbnail_url": "https://i.ytimg.com/vi/oBVi0smvm8Q/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "IIR Filter Design",
+      "Bilinear Transform",
+      "STM32 DSP",
+      "Digital Signal Processing"
+    ],
+    "difficulty": "Senior",
+    "why_watch": "Learn how to implement custom IIR filters on STM32 microcontrollers using the bilinear transform for advanced digital signal processing applications.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
+    "video_id": "Zs3r5XI8FBY",
+    "url": "https://www.youtube.com/watch?v=Zs3r5XI8FBY",
+    "title": "Capacitor Measurement and Modelling Basics (Bode 100) - Phil's Lab #150",
+    "channel": "Phil's Lab",
+    "duration": 2835,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Zs3r5XI8FBY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "Capacitor Impedance Measurement",
+      "Bode 100 Vector Network Analyzer",
+      "Capacitor ESL and ESR Modelling",
+      "Frequency Response Analysis"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn how to practically measure and model real-world capacitor parasitics like ESR and ESL using a Bode 100 vector network analyzer.",
+    "is_filler": false,
+    "signal_score": 9
+  },
+  {
     "video_id": "U5cqrrhq9TA",
     "url": "https://www.youtube.com/watch?v=U5cqrrhq9TA",
     "title": "The Most Important Circuit for our Electrical Future?! (PFC) EB#55",
@@ -1531,6 +1610,25 @@
     "signal_score": 8
   },
   {
+    "video_id": "y4REmZlE7Jg",
+    "url": "https://www.youtube.com/watch?v=y4REmZlE7Jg",
+    "title": "\"You must Unlearn what You have Learned\"",
+    "channel": "Altium Academy",
+    "duration": 4646,
+    "view_count": 94863,
+    "thumbnail_url": "https://i.ytimg.com/vi/y4REmZlE7Jg/hqdefault.jpg",
+    "primary_pillar": "Altium Tutorials",
+    "topics": [
+      "Altium Designer Best Practices",
+      "PCB Design Workflow Optimization",
+      "Overcoming Bad Routing Habits"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "This talk challenges common misconceptions in PCB design workflows, helping engineers unlearn inefficient habits and adopt professional Altium Designer methodologies.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
     "video_id": "TbEK4v_3Xuo",
     "url": "https://www.youtube.com/watch?v=TbEK4v_3Xuo",
     "title": "#334: How to tune a duplexer with a NanoVNA V2plus4 | is it possible?",
@@ -1684,6 +1782,25 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Learn how to implement a Fast Fourier Transform on STM32 microcontrollers using the CMSIS DSP library for real-time signal processing applications.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "rIhnBTFe--g",
+    "url": "https://www.youtube.com/watch?v=rIhnBTFe--g",
+    "title": "Introduction to power factor correction (PFC) and control",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 1798,
+    "view_count": 73122,
+    "thumbnail_url": "https://i.ytimg.com/vi/rIhnBTFe--g/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "Power Factor Correction (PFC)",
+      "Control Loops",
+      "Switch-Mode Power Supplies"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Professor Sam Ben-Yaakov provides a clear foundational overview of power factor correction principles and control strategies for power electronics.",
     "is_filler": false,
     "signal_score": 8
   },
@@ -3315,6 +3432,25 @@
     "signal_score": 8
   },
   {
+    "video_id": "KIEZmwB8AHw",
+    "url": "https://www.youtube.com/watch?v=KIEZmwB8AHw",
+    "title": "#387: How  to build and tune traps for a multi-band End Fed Half Wave (EFHW) antenna",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 714,
+    "view_count": 18000,
+    "thumbnail_url": "https://i.ytimg.com/vi/KIEZmwB8AHw/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "Antenna Traps",
+      "EFHW Antennas",
+      "RF Tuning"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn the practical design, construction, and tuning methodology for building multi-band traps for End Fed Half Wave antennas.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
     "video_id": "UrnRPwrctRE",
     "url": "https://www.youtube.com/watch?v=UrnRPwrctRE",
     "title": "Rise & Fall Times (Basics & Measurement) - Phil's Lab #145",
@@ -3370,6 +3506,63 @@
     ],
     "difficulty": "Intermediate",
     "why_watch": "Understand the unique operating principles and tube-like characteristics of Vertical Field-Effect Transistors (VFETs) and Static Induction Transistors.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "zfYK1vU3JMY",
+    "url": "https://www.youtube.com/watch?v=zfYK1vU3JMY",
+    "title": "#383: Measuring AM Modulation Depth using an Analog Oscilloscope (followup from #382)",
+    "channel": "Sam Ben-Yaakov",
+    "duration": 552,
+    "view_count": 16000,
+    "thumbnail_url": "https://i.ytimg.com/vi/zfYK1vU3JMY/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "AM Modulation Depth",
+      "Analog Oscilloscope Measurements",
+      "RF Signal Analysis"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn practical techniques for measuring AM modulation depth directly on an analog oscilloscope using waveforms.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "Hj-HVve1QC4",
+    "url": "https://www.youtube.com/watch?v=Hj-HVve1QC4",
+    "title": "Do You Connect Cable Shield Correctly?",
+    "channel": "Robert Feranec",
+    "duration": 3817,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Hj-HVve1QC4/hqdefault.jpg",
+    "primary_pillar": "EMC / EMI & Compliance",
+    "topics": [
+      "Cable Shielding",
+      "Grounding Techniques",
+      "EMI Mitigation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Learn the proper engineering principles for terminating cable shields to ensure effective EMI mitigation and avoid common ground loop pitfalls.",
+    "is_filler": false,
+    "signal_score": 8
+  },
+  {
+    "video_id": "VBmuJfcMeFk",
+    "url": "https://www.youtube.com/watch?v=VBmuJfcMeFk",
+    "title": "How to Start with Electronic Circuit Simulation for Free | Eric Bogatin",
+    "channel": "Robert Feranec",
+    "duration": 3463,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/VBmuJfcMeFk/hqdefault.jpg",
+    "primary_pillar": "Signal & Power Integrity",
+    "topics": [
+      "Circuit Simulation",
+      "SPICE Modeling",
+      "Signal Integrity Analysis"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Eric Bogatin demonstrates how to effectively utilize free electronic circuit simulation tools to analyze signal behavior and validate designs before physical prototyping.",
     "is_filler": false,
     "signal_score": 8
   },
@@ -4539,6 +4732,26 @@
     "signal_score": 7
   },
   {
+    "video_id": "lTD16PAXeAs",
+    "url": "https://www.youtube.com/watch?v=lTD16PAXeAs",
+    "title": "Beginners guide to KiCad",
+    "channel": "made by morten",
+    "duration": 3641,
+    "view_count": 43141,
+    "thumbnail_url": "https://i.ytimg.com/vi/lTD16PAXeAs/hqdefault.jpg",
+    "primary_pillar": "KiCad Tutorials",
+    "topics": [
+      "Schematic capture",
+      "PCB layout workflow",
+      "Footprint assignment",
+      "Design rule checking"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This tutorial provides a comprehensive walkthrough of the fundamental KiCad workflow from schematic to layout for engineers new to the EDA tool.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
     "video_id": "cWqeyn17Vac",
     "url": "https://www.youtube.com/watch?v=cWqeyn17Vac",
     "title": "#368: Overview of the Peak Atlas DCA Pro Model DCA75 Semiconductor Component Analyzer & Curve Tracer",
@@ -5057,6 +5270,84 @@
     ],
     "difficulty": "Beginner",
     "why_watch": "Learn how to quickly fabricate a portable ground-radial kit using readily available ribbon cable for field radio operations.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "Q8MKrVHcoNE",
+    "url": "https://www.youtube.com/watch?v=Q8MKrVHcoNE",
+    "title": "Factory Tour in China - Building Electronics | ELECROW",
+    "channel": "Robert Feranec",
+    "duration": 702,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Q8MKrVHcoNE/hqdefault.jpg",
+    "primary_pillar": "PCB Layout & Stackup",
+    "topics": [
+      "PCB Manufacturing",
+      "SMT Assembly Process",
+      "Factory Operations"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "Provides a practical overview of how printed circuit boards and SMT assemblies are physically produced in a modern Chinese manufacturing facility.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "Pr7b_Tx_ilE",
+    "url": "https://www.youtube.com/watch?v=Pr7b_Tx_ilE",
+    "title": "ESP32 for Beginners: Selecting module + Starting with Arduino and Espressif IDE",
+    "channel": "Robert Feranec",
+    "duration": 7137,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/Pr7b_Tx_ilE/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "ESP32 Module Selection",
+      "Arduino IDE Setup",
+      "Espressif IDE Integration",
+      "Microcontroller Prototyping"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This tutorial provides a comprehensive starting point for selecting the right ESP32 module and setting up the development environment using both Arduino and Espressif IDEs.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "gHC7uZBigmQ",
+    "url": "https://www.youtube.com/watch?v=gHC7uZBigmQ",
+    "title": "Can AI Read Schematic And Write Software For Your Boards?",
+    "channel": "Robert Feranec",
+    "duration": 1248,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/gHC7uZBigmQ/hqdefault.jpg",
+    "primary_pillar": "Lab & Practical Electronics",
+    "topics": [
+      "AI Schematic Analysis",
+      "Automated Firmware Generation",
+      "PCB Design Automation"
+    ],
+    "difficulty": "Intermediate",
+    "why_watch": "Explore the current capabilities and limitations of using artificial intelligence tools to interpret hardware schematics and automatically generate embedded software for custom printed circuit boards.",
+    "is_filler": false,
+    "signal_score": 7
+  },
+  {
+    "video_id": "anTMgvCK-3g",
+    "url": "https://www.youtube.com/watch?v=anTMgvCK-3g",
+    "title": "EEVblog 1730 - AC Basics Tutorial Part 8: Apparent, Reactive & Real Power",
+    "channel": "EEVblog",
+    "duration": 1687,
+    "view_count": 15000,
+    "thumbnail_url": "https://i.ytimg.com/vi/anTMgvCK-3g/hqdefault.jpg",
+    "primary_pillar": "Power Electronics",
+    "topics": [
+      "AC Power",
+      "Real Power",
+      "Reactive Power",
+      "Apparent Power"
+    ],
+    "difficulty": "Beginner",
+    "why_watch": "This tutorial clarifies the fundamental concepts of AC power by breaking down the relationships between real, reactive, and apparent power.",
     "is_filler": false,
     "signal_score": 7
   }
